@@ -1,0 +1,283 @@
+{
+  "ASTESIAMOD-ASTESIA_STRIKE.title": "Strike",
+  "ASTESIAMOD-ASTESIA_STRIKE.description": "Deal {Damage:diff()} damage.",
+
+  "ASTESIAMOD-ASTESIA_DEFEND.title": "Defend",
+  "ASTESIAMOD-ASTESIA_DEFEND.description": "Gain {Block:diff()} [gold]Block[/gold].",
+
+  "ASTESIAMOD-STARLIGHT_SLASH.title": "Starlight Slash",
+  "ASTESIAMOD-STARLIGHT_SLASH.description": "Deal {Damage:diff()} damage. Apply {Fragile:diff()} [gold]Astral Fragile[/gold].\nIf you have [gold]Block[/gold], gain {Orbit:diff()} [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-ORBIT_CALIBRATION.title": "Orbit Calibration",
+  "ASTESIAMOD-ORBIT_CALIBRATION.description": "Gain {Block:diff()} [gold]Block[/gold]. [gold]Scry[/gold] {Scry:diff()}.\nIf you have played an Attack this turn, draw {Cards:diff()} card.",
+
+  "ASTESIAMOD-ORIGINIUM_SWORD_RITE.title": "Originium Sword-Rite",
+  "ASTESIAMOD-ORIGINIUM_SWORD_RITE.description": "Gain {Block:diff()} [gold]Block[/gold]. Deal {Damage:diff()} damage.",
+
+  "ASTESIAMOD-TWIN_STAR_CROSS.title": "Twin-Star Cross",
+  "ASTESIAMOD-TWIN_STAR_CROSS.description": "Deal {Damage:diff()} damage [blue]2[/blue] times.\nIf you gained [gold]Block[/gold] this turn, apply {Fragile:diff()} [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-ARC_REFLECTION.title": "Arc Reflection",
+  "ASTESIAMOD-ARC_REFLECTION.description": "Gain {Block:diff()} [gold]Block[/gold].\nYour next Attack this turn deals +{Bonus:diff()} damage.",
+
+  "ASTESIAMOD-ARTS_SHIELD_BREAKER.title": "Arts Shield-Breaker",
+  "ASTESIAMOD-ARTS_SHIELD_BREAKER.description": "Deal {Damage:diff()} damage.\nIf you have [gold]Block[/gold], target loses {HpLoss:diff()} HP.",
+
+  "ASTESIAMOD-STARLIGHT_PIERCE.title": "Starlight Pierce",
+  "ASTESIAMOD-STARLIGHT_PIERCE.description": "Deal {Damage:diff()} damage.\nIf the target has [gold]Astral Fragile[/gold], it loses {HpLoss:diff()} HP and you draw [blue]1[/blue] card (once per turn).",
+  "ASTESIAMOD-STARLIGHT_PIERCE.unleashedDescription": "Deal {Damage:diff()} damage.\nIf the target has [gold]Astral Fragile[/gold], it loses {HpLoss:diff()} HP and you gain {energyPrefix:energyIcons(1)} (once per turn).",
+
+  "ASTESIAMOD-STARDUST_SWEEP.title": "Stardust Sweep",
+  "ASTESIAMOD-STARDUST_SWEEP.description": "Deal {Damage:diff()} damage and apply {Fragile:diff()} [gold]Astral Fragile[/gold] to ALL enemies.",
+
+  "ASTESIAMOD-GATHERING_SLASH.title": "Gathering Slash",
+  "ASTESIAMOD-GATHERING_SLASH.description": "Deal {Damage:diff()} damage.\nGain {Orbit:diff()} [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-ASTROLOGY_READING.title": "Astrology Reading",
+  "ASTESIAMOD-ASTROLOGY_READING.description": "Draw {Cards:diff()} cards.\nSwitch to a different random basic [gold]Constellation[/gold].",
+
+  "ASTESIAMOD-STARDUST_GLEANING.title": "Stardust Gleaning",
+  "ASTESIAMOD-STARDUST_GLEANING.description": "Gain {Block:diff()} [gold]Block[/gold]. Add {Cards:diff()} random 0-cost [gold]Starlight Token(s)[/gold] into your hand.",
+
+  "ASTESIAMOD-SIGN_RESONANCE.title": "Sign Resonance",
+  "ASTESIAMOD-SIGN_RESONANCE.description": "Trigger by active [gold]Constellation[/gold]:\n[gold]Taurus[/gold]: Gain {Block:diff()} [gold]Block[/gold];\n[gold]Cygnus[/gold]: Draw {Cards:diff()} cards;\n[gold]Draco[/gold]: Deal {Damage:diff()} to ALL enemies;\n[gold]Polaris[/gold]: Trigger ALL!",
+  "ASTESIAMOD-SIGN_RESONANCE.unleashedDescription": "Trigger by active [gold]Constellation[/gold]:\n[gold]Taurus[/gold]: Gain {Block:diff()} [gold]Block[/gold];\n[gold]Cygnus[/gold]: Draw {Cards:diff()} & gain {energyPrefix:energyIcons(1)};\n[gold]Draco[/gold]: Deal {Damage:diff()} to ALL enemies;\n[gold]Polaris[/gold]: Trigger ALL!",
+
+  "ASTESIAMOD-STARRY_SHORTHAND.title": "Starry Shorthand",
+  "ASTESIAMOD-STARRY_SHORTHAND.description": "[gold]Scry[/gold] {Scry:diff()}. Draw {Cards:diff()} card.",
+
+  "ASTESIAMOD-PROPHETIC_SLASH.title": "Prophetic Slash",
+  "ASTESIAMOD-PROPHETIC_SLASH.description": "Deal {Damage:diff()} damage. [gold]Scry[/gold] {Scry:diff()}.\nIf the top card of your Draw Pile is a Skill, gain {Block:diff()} [gold]Block[/gold].",
+
+  "ASTESIAMOD-CONSTELLATION_GUARD.title": "Constellation Guard",
+  "ASTESIAMOD-CONSTELLATION_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].\nWhenever you play an Attack, gain {Guard:diff()} [gold]Block[/gold]. Whenever you play a Skill, your next Attack deals +{Guard:diff()} damage.",
+
+  "ASTESIAMOD-ASTROLABE_CYCLE.title": "Astrolabe Cycle",
+  "ASTESIAMOD-ASTROLABE_CYCLE.description": "[gold]Star Orbit[/gold] cap +{CapBonus:diff()}.\nAt the start of each turn, gain [blue]1[/blue] [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-STAR_SHIELD_RITE.title": "Star-Shield Rite",
+  "ASTESIAMOD-STAR_SHIELD_RITE.description": "Gain {Block:diff()} [gold]Block[/gold], then deal damage equal to your [gold]Block[/gold].\n(Deals {CalculatedDamage:diff()} damage)",
+
+  "ASTESIAMOD-MORNING_ALARM.title": "Morning Star Alarm",
+  "ASTESIAMOD-MORNING_ALARM.description": "Draw {Cards:diff()} card(s). Gain {Energy:energyIcons()} and {Orbit:diff()} [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-STARLIGHT_SWORD.title": "Starlight Sword",
+  "ASTESIAMOD-STARLIGHT_SWORD.description": "Gain {Block:diff()} [gold]Block[/gold] (+{BonusBlock:diff()} at [blue]5+[/blue] [gold]Star Orbit[/gold]). Deal {Damage:diff()} damage to ALL enemies.\nSpend all [gold]Star Orbit[/gold]: deal {PerOrbit:diff()} damage to a random enemy per stack.",
+  "ASTESIAMOD-STARLIGHT_SWORD.unleashedDescription": "Gain {Block:diff()} [gold]Block[/gold]. Deal {Damage:diff()} damage to ALL enemies.\nSpend all [gold]Star Orbit[/gold]: deal {PerOrbit:diff()} damage to a random enemy for each stack (at [blue]5+[/blue] stacks, retain {RetainOrbit:diff()} [gold]Star Orbit[/gold]).",
+
+  "ASTESIAMOD-UNCHARTED_STAR_MAP.title": "Uncharted Star Map",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP.description": "Apply [blue]+1[/blue] extra [gold]Astral Fragile[/gold].\nEach Attack's first hit against a target with [gold]Astral Fragile[/gold] causes it to lose {HpLoss:diff()} HP.",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP.unleashedDescription": "Apply [blue]+1[/blue] extra [gold]Astral Fragile[/gold].\nEnemies with [gold]Astral Fragile[/gold] deal {Reduce:diff()}% less damage and lose {HpLoss:diff()} HP whenever hit by your Attacks.",
+
+  "ASTESIAMOD-ORBIT_SHATTER_BURST.title": "Orbit Shatter Burst",
+  "ASTESIAMOD-ORBIT_SHATTER_BURST.description": "Spend up to {MaxSpend:diff()} [gold]Star Orbit[/gold]: for each spent, deal {Damage:diff()} damage to ALL enemies.\nIf at [blue]5+[/blue] [gold]Star Orbit[/gold], ALL enemies lose {HpLoss:diff()} HP.",
+  "ASTESIAMOD-ORBIT_SHATTER_BURST.unleashedDescription": "Spend up to {MaxSpend:diff()} [gold]Star Orbit[/gold]: for each spent, deal {Damage:diff()} damage to ALL enemies.\nIf at [blue]5+[/blue] [gold]Star Orbit[/gold], gain {energyPrefix:energyIcons(1)} and ALL enemies lose {HpLoss:diff()} HP.",
+
+  "ASTESIAMOD-SIGN_REPRISE.title": "Constellation Reprise",
+  "ASTESIAMOD-SIGN_REPRISE.description": "Switch to a different basic [gold]Constellation[/gold] ({PolarisPct:diff()}% chance for [gold]Polaris[/gold]!). Draw {Cards:diff()} card.",
+
+  "ASTESIAMOD-ORBIT_ANCHOR.title": "Orbit Anchor",
+  "ASTESIAMOD-ORBIT_ANCHOR.description": "Gain {Block:diff()} [gold]Block[/gold].\nLock your current [gold]Constellation[/gold] for {Turns:diff()} turns.",
+
+  "ASTESIAMOD-STAR_SURGE_MOMENT.title": "Star Surge",
+  "ASTESIAMOD-STAR_SURGE_MOMENT.description": "For the first [blue]2[/blue] [gold]Constellation[/gold] switches each turn, add [blue]1[/blue] {Stacks:cond:>1?chosen (1 of 3)|random} [gold]Starlight Token[/gold] to your hand.",
+  "ASTESIAMOD-STAR_SURGE_MOMENT.unleashedDescription": "Whenever you switch [gold]Constellations[/gold], add [blue]1[/blue] {Stacks:cond:>1?chosen (1 of 3)|random} [gold]Starlight Token[/gold] to your hand.",
+
+  "ASTESIAMOD-STARFALL_DICE.title": "Starfall Dice",
+  "ASTESIAMOD-STARFALL_DICE.description": "Deal {Damage:diff()} damage to a random enemy [blue]{IfUpgraded:show:X+1|X}[/blue] times.\nEach hit randomly triggers: +3 [gold]Block[/gold] / +1 [gold]Astral Fragile[/gold] / Draw 1 / +1 [gold]Star Orbit[/gold].",
+  "ASTESIAMOD-STARFALL_DICE.unleashedDescription": "Deal {Damage:diff()} damage to a random enemy [blue]X+1[/blue] times.\nEach hit randomly triggers: +3 [gold]Block[/gold] / +1 [gold]Astral Fragile[/gold] / Draw 1 / +1 [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-ASTGENNE_RESONANCE.title": "Astgenne Resonance",
+  "ASTESIAMOD-ASTGENNE_RESONANCE.description": "Deal {Damage:diff()} damage and bounce {Damage:diff()} damage to another random enemy (1.5x if solo), then [gold]Scry[/gold] {Scry:diff()}.",
+
+  "ASTESIAMOD-TWIN_STARS_INTERTWINED.title": "Twin Stars Intertwined",
+  "ASTESIAMOD-TWIN_STARS_INTERTWINED.description": "Alternating Attack and Skill causes a random enemy to lose {Damage:diff()} HP (max {Damage:cond:>=3?4|3} times/turn).",
+  "ASTESIAMOD-TWIN_STARS_INTERTWINED.unleashedDescription": "Alternating Attack and Skill causes a random enemy to lose {Damage:diff()} HP (max {Damage:cond:>=5?6|4} times/turn).",
+
+  "ASTESIAMOD-SWORD_IS_STARLIGHT.title": "My Sword Is Starlight",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT.description": "Gain [blue]3[/blue] [gold]Star Orbit[/gold] and increase [gold]Star Orbit[/gold] cap by [blue]3[/blue] (hard cap [blue]10[/blue]).\nSpending [gold]Star Orbit[/gold] grants {Block:diff()} [gold]Block[/gold]; first spend each turn refunds [blue]1[/blue] stack.",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT.unleashedDescription": "Fill [gold]Star Orbit[/gold] and remove its hard cap.\nSpending [gold]Star Orbit[/gold] refunds [blue]1[/blue] [gold]Star Orbit[/gold] and grants {Block:diff()} [gold]Block[/gold].",
+
+  "ASTESIAMOD-GALAXY_SWORD_DOMAIN.title": "Galaxy Sword Domain",
+  "ASTESIAMOD-GALAXY_SWORD_DOMAIN.description": "Deal {Damage:diff()} damage to ALL enemies.\nSpend all [gold]Star Orbit[/gold]: gain {Block:diff()} [gold]Block[/gold] and deal {PerOrbit:diff()} damage to a random enemy per stack.",
+  "ASTESIAMOD-GALAXY_SWORD_DOMAIN.unleashedDescription": "Deal {Damage:diff()} damage to ALL enemies.\nSpend all [gold]Star Orbit[/gold]: gain {Block:diff()} [gold]Block[/gold] and deal {PerOrbit:diff()} damage to a random enemy per stack (at [blue]5+[/blue] stacks, retain {RetainOrbit:diff()}).",
+
+  "ASTESIAMOD-GRAND_CONJUNCTION.title": "Grand Conjunction",
+  "ASTESIAMOD-GRAND_CONJUNCTION.description": "Illuminate [gold]Polaris[/gold] (all three basic [gold]Constellations[/gold]) and draw {Cards:diff()} cards.",
+
+  "ASTESIAMOD-FRLIBE_ON_THE_PALACE.title": "Frlibe on the Palace",
+  "ASTESIAMOD-FRLIBE_ON_THE_PALACE.description": "At turn start, illuminate [blue]2[/blue] random [gold]Constellations[/gold].\nFor the first [blue]2[/blue] switches each turn, apply [blue]1[/blue] [gold]Astral Fragile[/gold] to ALL enemies and draw [blue]1[/blue] card.{ExtraRoll:cond:>0?\nImmediately illuminate [blue]1[/blue] extra [gold]Constellation[/gold].|}",
+  "ASTESIAMOD-FRLIBE_ON_THE_PALACE.unleashedDescription": "At turn start, illuminate [blue]2[/blue] random [gold]Constellations[/gold].\nWhenever you switch [gold]Constellations[/gold], apply [blue]2[/blue] [gold]Astral Fragile[/gold] to ALL enemies and draw [blue]1[/blue] card.{ExtraRoll:cond:>0?\nImmediately illuminate [blue]1[/blue] extra [gold]Constellation[/gold].|}",
+
+  "ASTESIAMOD-STARS_WITNESS_PAST.title": "Stars Witness the Past",
+  "ASTESIAMOD-STARS_WITNESS_PAST.description": "At turn start, [gold]Scry[/gold] {ScryAmt:diff()}.\nFor the first {Triggers:diff()} time(s) per turn you discard via [gold]Scry[/gold], replay your next card this turn.",
+  "ASTESIAMOD-STARS_WITNESS_PAST.unleashedDescription": "At turn start, [gold]Scry[/gold] {ScryAmt:diff()}.\nFor the first {Triggers:diff()} time(s) per turn you discard via [gold]Scry[/gold], gain {energyPrefix:energyIcons(1)} and replay your next card this turn.",
+
+  "ASTESIAMOD-STAR_SHARD_SLASH.title": "Starshard Slash",
+  "ASTESIAMOD-STAR_SHARD_SLASH.description": "Deal {Damage:diff()} damage, target loses {HpLoss:diff()} HP, and apply {Fragile:diff()} [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-STAR_CURTAIN.title": "Star Curtain",
+  "ASTESIAMOD-STAR_CURTAIN.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "ASTESIAMOD-STAR_CURTAIN.unleashedDescription": "Gain {Block:diff()} [gold]Block[/gold].\nIf you played an Attack this turn, draw {Cards:diff()} card.",
+
+  "ASTESIAMOD-GLIMMER_REVELATION.title": "Glimmer Revelation",
+  "ASTESIAMOD-GLIMMER_REVELATION.description": "[gold]Scry[/gold] {Scry:diff()}. Draw {Cards:diff()} card.",
+
+  "ASTESIAMOD-SIGN_FRAGMENT.title": "Constellation Fragment",
+  "ASTESIAMOD-SIGN_FRAGMENT.description": "{Orbit:cond:>0?Gain [blue]1[/blue] [gold]Star Orbit[/gold]. |}Switch to a different basic [gold]Constellation[/gold].",
+  "ASTESIAMOD-SIGN_FRAGMENT.unleashedDescription": "Gain {Orbit:diff()} [gold]Star Orbit[/gold]. Switch to a different basic [gold]Constellation[/gold].",
+
+  "ASTESIAMOD-METEOR_AFTERGLOW.title": "Meteor Afterglow",
+  "ASTESIAMOD-METEOR_AFTERGLOW.description": "Deal {Damage:diff()} damage to ALL enemies.\nReduce the cost of [blue]1[/blue] random card in your hand by [blue]1[/blue] this turn.",
+
+  "ASTESIAMOD-CHOOSE_TAURUS_OPTION.title": "Constellation: Taurus",
+  "ASTESIAMOD-CHOOSE_TAURUS_OPTION.description": "Illuminate [gold]Taurus[/gold]:\nSkills [blue]+1[/blue] ([blue]+2[/blue] Conjunction) [gold]Block[/gold]; first Attack [blue]+2[/blue] [gold]Block[/gold] (every Attack [blue]+2[/blue] in Conjunction).",
+  "ASTESIAMOD-CHOOSE_TAURUS_OPTION.unleashedDescription": "Illuminate [gold]Taurus[/gold]:\nSkills [blue]+2[/blue] ([blue]+4[/blue] Conjunction) [gold]Block[/gold]; first Attack [blue]+2[/blue] [gold]Block[/gold] (every Attack [blue]+3[/blue] in Conjunction).",
+
+  "ASTESIAMOD-CHOOSE_CYGNUS_OPTION.title": "Constellation: Cygnus",
+  "ASTESIAMOD-CHOOSE_CYGNUS_OPTION.description": "Illuminate [gold]Cygnus[/gold]:\nEvery [blue]3[/blue] cards draw [blue]1[/blue] (max [blue]1[/blue], [blue]2[/blue] in Conjunction with {energyPrefix:energyIcons(1)} on 1st trigger).",
+  "ASTESIAMOD-CHOOSE_CYGNUS_OPTION.unleashedDescription": "Illuminate [gold]Cygnus[/gold]:\nEvery [blue]2[/blue] cards draw [blue]1[/blue] (max [blue]2[/blue], [blue]4[/blue] Conjunction); first [blue]1[/blue] ([blue]2[/blue] Conjunction) trigger(s) grant {energyPrefix:energyIcons(1)}.",
+
+  "ASTESIAMOD-CHOOSE_DRACO_OPTION.title": "Constellation: Draco",
+  "ASTESIAMOD-CHOOSE_DRACO_OPTION.description": "Illuminate [gold]Draco[/gold]:\nAttacks [blue]+1[/blue] ([blue]+2[/blue] Conjunction); first hit (each Attack's first hit per target in Conjunction) applies [blue]1[/blue] [gold]Astral Fragile[/gold].",
+  "ASTESIAMOD-CHOOSE_DRACO_OPTION.unleashedDescription": "Illuminate [gold]Draco[/gold]:\nAttacks [blue]+2[/blue] ([blue]+4[/blue] Conjunction); first (every in Conjunction) hit applies [blue]1[/blue] [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-GLIMMER_SWORD_DANCE.title": "Glimmer Sword-Dance",
+  "ASTESIAMOD-GLIMMER_SWORD_DANCE.description": "Deal {Damage:diff()} damage [blue]3[/blue] times.\nIf you have [gold]Star Orbit[/gold], gain {Block:diff()} [gold]Block[/gold].",
+
+  "ASTESIAMOD-GUARD_STANCE.title": "Guard Stance",
+  "ASTESIAMOD-GUARD_STANCE.description": "Gain {Block:diff()} [gold]Block[/gold].\nIf you have played an Attack this turn, gain {Orbit:diff()} [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-HILT_LUMINANCE.title": "Hilt Luminance",
+  "ASTESIAMOD-HILT_LUMINANCE.description": "Gain {Orbit:diff()} [gold]Star Orbit[/gold].\nYour next Attack this turn deals +{Bonus:diff()} damage.",
+
+  "ASTESIAMOD-METEOR_THRUST.title": "Meteor Thrust",
+  "ASTESIAMOD-METEOR_THRUST.description": "Deal {Damage:diff()} damage. Apply {Fragile:diff()} [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-STARLIGHT_BARRIER.title": "Starlight Barrier",
+  "ASTESIAMOD-STARLIGHT_BARRIER.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {Weak:diff()} [gold]Weak[/gold] to ALL enemies.",
+
+  "ASTESIAMOD-FATE_ROLL.title": "Fate Roll",
+  "ASTESIAMOD-FATE_ROLL.description": "Deal {Damage:diff()} damage.\nSwitch to a different basic [gold]Constellation[/gold] ({PolarisPct:diff()}% chance for [gold]Polaris[/gold]).",
+
+  "ASTESIAMOD-PROPHETIC_VEIL.title": "Prophetic Veil",
+  "ASTESIAMOD-PROPHETIC_VEIL.description": "Gain {Block:diff()} [gold]Block[/gold]. [gold]Scry[/gold] {Scry:diff()}.\nIf the top card of your Draw Pile is an Attack, draw {Cards:diff()} card.",
+
+  "ASTESIAMOD-ARCHIVE_FILING.title": "Archive Filing",
+  "ASTESIAMOD-ARCHIVE_FILING.description": "Gain {Block:diff()} [gold]Block[/gold]. Draw {Cards:diff()} cards.\nPlace [blue]1[/blue] card from your hand on top of your Draw Pile.",
+  "ASTESIAMOD-ARCHIVE_FILING.selectionScreenPrompt": "Choose a card to place on top of your Draw Pile",
+
+  "ASTESIAMOD-TAURUS_BASTION.title": "Taurus Bastion",
+  "ASTESIAMOD-TAURUS_BASTION.description": "Gain {Block:diff()} [gold]Block[/gold] and illuminate [gold]Taurus[/gold].\nIf already in [gold]Taurus[/gold] (or [gold]Polaris[/gold]), gain {Blur:diff()} [gold]Blur[/gold].",
+
+  "ASTESIAMOD-ARTS_GUARD_COMBO.title": "Arts-Guard Combo",
+  "ASTESIAMOD-ARTS_GUARD_COMBO.description": "Gain {Block:diff()} [gold]Block[/gold]. Deal {Damage:diff()} damage.\nIf [gold]Starlight Resonance[/gold] triggered this turn, draw {Cards:diff()} card.",
+  "ASTESIAMOD-ARTS_GUARD_COMBO.unleashedDescription": "Gain {Block:diff()} [gold]Block[/gold]. Deal {Damage:diff()} damage.\nIf [gold]Starlight Resonance[/gold] triggered this turn, draw {Cards:diff()} card and gain {Energy:energyIcons()}.",
+
+  "ASTESIAMOD-STARLIGHT_REFLECTION.title": "Starlight Reflection",
+  "ASTESIAMOD-STARLIGHT_REFLECTION.description": "Gain {Block:diff()} [gold]Block[/gold].\nUntil your next turn, whenever you take Attack damage, the attacker loses {Reflect:diff()} HP and gains [blue]1[/blue] [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-CEREMONIAL_STANCE.title": "Ceremonial Swordplay",
+  "ASTESIAMOD-CEREMONIAL_STANCE.description": "Gain {Orbit:diff()} [gold]Star Orbit[/gold].\nWhenever you gain [gold]Star Orbit[/gold], gain {Block:diff()} [gold]Block[/gold] per stack.",
+
+  "ASTESIAMOD-TWIN_BLADE_WARD.title": "Twin-Blade Ward",
+  "ASTESIAMOD-TWIN_BLADE_WARD.description": "Gain {Block:diff()} [gold]Block[/gold] (+{PerOrbit:diff()} per [gold]Star Orbit[/gold]). Deal {Damage:diff()} damage.",
+
+  "ASTESIAMOD-ASTRAL_ECLIPSE_SPREAD.title": "Astral Eclipse Spread",
+  "ASTESIAMOD-ASTRAL_ECLIPSE_SPREAD.description": "Apply {Fragile:diff()} [gold]Astral Fragile[/gold] to target, then raise all other enemies' [gold]Astral Fragile[/gold] up to the target's stacks.",
+
+  "ASTESIAMOD-DRACO_SKYREND.title": "Draco Skyrend",
+  "ASTESIAMOD-DRACO_SKYREND.description": "Deal {Damage:diff()} damage to ALL enemies and illuminate [gold]Draco[/gold].\nIf already in [gold]Draco[/gold] (or [gold]Polaris[/gold]), ALL enemies lose {HpLoss:diff()} HP and gain {Fragile:diff()} [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-STARLIGHT_CHARGE.title": "Starlight Charge",
+  "ASTESIAMOD-STARLIGHT_CHARGE.description": "Gain {Orbit:diff()} [gold]Star Orbit[/gold].",
+  "ASTESIAMOD-STARLIGHT_CHARGE.unleashedDescription": "Gain {Orbit:diff()} [gold]Star Orbit[/gold] and {Energy:energyIcons()}.",
+
+  "ASTESIAMOD-DAWNBLADE_MIRAGE.title": "Dawnblade Mirage",
+  "ASTESIAMOD-DAWNBLADE_MIRAGE.description": "Deal {Damage:diff()} damage.\nAdd [blue]1[/blue] [gold]Starshard Slash{IfUpgraded:show:+|}[/gold] to your hand.",
+
+  "ASTESIAMOD-ORIGINIUM_RESONANCE_BLADE.title": "Originium Resonance",
+  "ASTESIAMOD-ORIGINIUM_RESONANCE_BLADE.description": "Deal {Damage:diff()} damage.\nIf the target has [gold]Astral Fragile[/gold], it loses {HpLoss:diff()} HP.",
+
+  "ASTESIAMOD-WHISPER_OF_STARS.title": "Whisper of Stars",
+  "ASTESIAMOD-WHISPER_OF_STARS.description": "[gold]Scry[/gold] {Scry:diff()}. Add [blue]1[/blue] random {IfUpgraded:show:upgraded |}[gold]Starlight Token[/gold] to your hand.",
+
+  "ASTESIAMOD-FATE_DEFLECTION.title": "Fate Deflection",
+  "ASTESIAMOD-FATE_DEFLECTION.description": "Gain {Block:diff()} [gold]Block[/gold]. Switch to a different basic [gold]Constellation[/gold] and apply {Weak:diff()} [gold]Weak[/gold] to ALL enemies.",
+
+  "ASTESIAMOD-CYGNUS_SLIPSTREAM.title": "Cygnus Slipstream",
+  "ASTESIAMOD-CYGNUS_SLIPSTREAM.description": "Draw {Cards:diff()} card(s) and illuminate [gold]Cygnus[/gold].\nIf already in [gold]Cygnus[/gold] (or [gold]Polaris[/gold]), gain {Energy:energyIcons()}.",
+
+  "ASTESIAMOD-OCCULT_TEA_PARTY.title": "Occult Tea Party",
+  "ASTESIAMOD-OCCULT_TEA_PARTY.description": "[gold]Exhaust[/gold] [blue]1[/blue] card in hand. Draw {Cards:diff()} card(s) and add [blue]1[/blue] random [gold]Starlight Token[/gold] to your hand.",
+  "ASTESIAMOD-OCCULT_TEA_PARTY.unleashedDescription": "[gold]Exhaust[/gold] [blue]1[/blue] card in hand. Gain {Energy:energyIcons()}, draw {Cards:diff()} cards, and add [blue]1[/blue] random [gold]Starlight Token[/gold] to your hand.",
+
+  "ASTESIAMOD-RHINE_LITERATURE_STUDY.title": "Rhine Philology",
+  "ASTESIAMOD-RHINE_LITERATURE_STUDY.description": "Whenever you [gold]Scry[/gold], gain {Block:diff()} [gold]Block[/gold].\n[gold]Scry[/gold] {Scry:diff()}.",
+
+  "ASTESIAMOD-FULFILLED_PROPHECY.title": "Fulfilled Prophecy",
+  "ASTESIAMOD-FULFILLED_PROPHECY.description": "[gold]Scry[/gold] {Scry:diff()}.\nDeal {Damage:diff()} damage (+{PerDiscard:diff()} for each card discarded by this [gold]Scry[/gold]).",
+
+  "ASTESIAMOD-STAR_CHART_SURVEY.title": "Star-Chart Survey",
+  "ASTESIAMOD-STAR_CHART_SURVEY.description": "[gold]Scry[/gold] {Scry:diff()}. Draw {Cards:diff()} card and reduce its cost by [blue]1[/blue] this turn.",
+
+  "ASTESIAMOD-FORGED_CONSTELLATION.title": "Forged Constellation",
+  "ASTESIAMOD-FORGED_CONSTELLATION.description": "Gain {Block:diff()} [gold]Block[/gold].\nChoose [blue]1[/blue] of the 3 basic [gold]Constellations[/gold] to illuminate.",
+
+  "ASTESIAMOD-INGENIOUS_CRAFT.title": "Ingenious Craft",
+  "ASTESIAMOD-INGENIOUS_CRAFT.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Upgrade[/gold] {IfUpgraded:show:ALL cards|[blue]1[/blue] card} in your hand and add [blue]1[/blue] random [gold]Starlight Token[/gold] to your hand.",
+
+  "ASTESIAMOD-STELLAR_CALCULUS.title": "Stellar Calculus",
+  "ASTESIAMOD-STELLAR_CALCULUS.description": "Put [blue]1[/blue] card from your Discard Pile on top of your Draw Pile.\nGain {Orbit:diff()} [gold]Star Orbit[/gold].{IfUpgraded:show:\nDraw [blue]1[/blue] card.|}",
+  "ASTESIAMOD-STELLAR_CALCULUS.unleashedDescription": "Put [blue]1[/blue] card from your Discard Pile on top of your Draw Pile and reduce its cost by [blue]1[/blue] until played.\nGain {Orbit:diff()} [gold]Star Orbit[/gold].{IfUpgraded:show:\nDraw [blue]1[/blue] card.|}",
+  "ASTESIAMOD-STELLAR_CALCULUS.selectionScreenPrompt": "Choose a card from Discard Pile to place on top of Draw Pile",
+
+  "ASTESIAMOD-MYRIAD_STAR_AEGIS.title": "Myriad Star Aegis",
+  "ASTESIAMOD-MYRIAD_STAR_AEGIS.description": "Gain {Block:diff()} [gold]Block[/gold] and [blue]1[/blue] [gold]Star Orbit[/gold] per enemy (max [blue]3[/blue]).\nGain {Blur:diff()} [gold]Blur[/gold].",
+  "ASTESIAMOD-MYRIAD_STAR_AEGIS.unleashedDescription": "Gain {Block:diff()} [gold]Block[/gold] and [blue]1[/blue] [gold]Star Orbit[/gold] per enemy.\nGain {Blur:diff()} [gold]Blur[/gold].",
+
+  "ASTESIAMOD-SACRED_STAR_VERDICT.title": "Sacred Star Verdict",
+  "ASTESIAMOD-SACRED_STAR_VERDICT.description": "Spend up to {MaxSpend:diff()} [gold]Star Orbit[/gold]. Deal {Damage:diff()} (+{PerOrbit:diff()} per stack) damage and apply {Fragile:diff()} [gold]Astral Fragile[/gold].\nIf at [blue]5+[/blue] [gold]Star Orbit[/gold], ALL enemies lose {LossPerOrbit:diff()} HP per stack spent.",
+  "ASTESIAMOD-SACRED_STAR_VERDICT.unleashedDescription": "Spend up to {MaxSpend:diff()} [gold]Star Orbit[/gold]. Deal {Damage:diff()} (+{PerOrbit:diff()} per stack) damage and apply {Fragile:diff()} [gold]Astral Fragile[/gold].\nIf at [blue]5+[/blue] [gold]Star Orbit[/gold], gain {energyPrefix:energyIcons(1)} and ALL enemies lose {LossPerOrbit:diff()} HP per stack spent.",
+
+  "ASTESIAMOD-STAR_CORE_WATCH.title": "Star-Core Watch",
+  "ASTESIAMOD-STAR_CORE_WATCH.description": "At turn start, gain {Mult:diff()} [gold]Block[/gold] per [gold]Star Orbit[/gold].\nTriggering [gold]Starlight Resonance[/gold] at [blue]5+[/blue] [gold]Star Orbit[/gold] grants {energyPrefix:energyIcons(1)}.",
+  "ASTESIAMOD-STAR_CORE_WATCH.unleashedDescription": "At turn start, gain {Mult:diff()} [gold]Block[/gold] per [gold]Star Orbit[/gold].\nTriggering [gold]Starlight Resonance[/gold] grants {energyPrefix:energyIcons(1)}.",
+
+  "ASTESIAMOD-SEEKERS_ELEGANCE.title": "Seeker's Gift",
+  "ASTESIAMOD-SEEKERS_ELEGANCE.description": "{Picks:diff()} times, choose [blue]1[/blue] of [blue]3[/blue] {IfUpgraded:show:[gold]Upgraded[/gold] |}[gold]Starlight Tokens[/gold] to add to your hand.",
+  "ASTESIAMOD-SEEKERS_ELEGANCE.unleashedDescription": "{Picks:diff()} times, choose [blue]1[/blue] of [blue]3[/blue] [gold]Upgraded[/gold] [gold]Starlight Tokens[/gold] to add to your hand.",
+
+  "ASTESIAMOD-STARRY_MARVEL.title": "Starry Marvel",
+  "ASTESIAMOD-STARRY_MARVEL.description": "At turn start, add [blue]1[/blue] random {Damage:cond:>=3?upgraded |}[gold]Starlight Token[/gold] to your hand.\nPlaying a 0-cost card causes a random enemy to lose {Damage:diff()} HP.",
+  "ASTESIAMOD-STARRY_MARVEL.unleashedDescription": "At turn start, add [blue]1[/blue] random {Damage:cond:>=5?upgraded |}[gold]Starlight Token[/gold] to your hand.\nPlaying a 0-cost card causes a random enemy to lose {Damage:diff()} HP.",
+
+  "ASTESIAMOD-INVERTED_ASTROLABE.title": "Inverted Astrolabe",
+  "ASTESIAMOD-INVERTED_ASTROLABE.description": "Shuffle your Discard Pile into your Draw Pile, [gold]Scry[/gold] {Scry:diff()}, draw {Cards:diff()} cards, and gain {Orbit:diff()} [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-DAZZLING_INSTANT.title": "Dazzling Instant",
+  "ASTESIAMOD-DAZZLING_INSTANT.description": "Gain {Energy:energyIcons()} and draw {Cards:diff()} card.\nLose {Drain:diff()} [gold]Star Orbit[/gold] at the end of this turn.",
+
+  "ASTESIAMOD-TRIMOUNTS_VOID.title": "Trimounts' Hollow",
+  "ASTESIAMOD-TRIMOUNTS_VOID.description": "Deal {Damage:diff()} damage and apply {Fragile:diff()} [gold]Astral Fragile[/gold] and {Weak:diff()} [gold]Weak[/gold] to ALL enemies.\nIf in [gold]Polaris[/gold] or at [blue]5+[/blue] [gold]Star Orbit[/gold], ALL enemies lose {HpLoss:diff()} HP.",
+
+  "ASTESIAMOD-DAWN_AND_REFULGENCE.title": "Dawn & Refulgence",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE.description": "When [gold]Starlight Resonance[/gold] triggers, gain {Stacks:diff()} [gold]Star Orbit[/gold], apply {Stacks:diff()} [gold]Astral Fragile[/gold] to ALL enemies, and gain [blue]3[/blue]x{Stacks:diff()} [gold]Block[/gold].",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE.unleashedDescription": "When [gold]Starlight Resonance[/gold] triggers, gain {Stacks:diff()} [gold]Star Orbit[/gold], apply {Stacks:diff()} [gold]Astral Fragile[/gold] to ALL enemies, and gain [blue]4[/blue]x{Stacks:diff()} [gold]Block[/gold].",
+
+  "ASTESIAMOD-GEMINI_RADIANCE.title": "Gemini Radiance",
+  "ASTESIAMOD-GEMINI_RADIANCE.description": "Deal {Damage:diff()} damage.\nCopy [blue]1[/blue] card in your hand with [gold]Exhaust[/gold]{IfUpgraded:show: costing [blue]1[/blue] less this turn|}.",
+  "ASTESIAMOD-GEMINI_RADIANCE.unleashedDescription": "Deal {Damage:diff()} damage.\nCopy [blue]1[/blue] card in your hand with [gold]Exhaust[/gold]{IfUpgraded:show: costing [blue]0[/blue] this turn|}.",
+  "ASTESIAMOD-GEMINI_RADIANCE.selectionScreenPrompt": "Choose a card in hand to copy",
+
+  "ASTESIAMOD-FAINT_STARLIGHT_ECHO.title": "Faint Starlight Echo",
+  "ASTESIAMOD-FAINT_STARLIGHT_ECHO.description": "Return [blue]1[/blue] card from your [gold]Exhaust[/gold] pile to your hand.\nGain {Orbit:diff()} [gold]Star Orbit[/gold].",
+  "ASTESIAMOD-FAINT_STARLIGHT_ECHO.selectionScreenPrompt": "Choose an Exhausted card to return to hand",
+
+  "ASTESIAMOD-CELESTIAL_ATLAS.title": "Celestial Atlas",
+  "ASTESIAMOD-CELESTIAL_ATLAS.description": "Choose [blue]1[/blue] basic [gold]Constellation[/gold] to illuminate.\nWhenever you switch [gold]Constellations[/gold], gain [blue]1[/blue] [gold]Star Orbit[/gold] and [blue]2[/blue] [gold]Block[/gold]; every 4th switch illuminates [gold]Polaris[/gold]!",
+  "ASTESIAMOD-CELESTIAL_ATLAS.unleashedDescription": "Choose [blue]1[/blue] basic [gold]Constellation[/gold] to illuminate.\nWhenever you switch [gold]Constellations[/gold], gain [blue]1[/blue] [gold]Star Orbit[/gold] and [blue]4[/blue] [gold]Block[/gold]; every 3rd switch illuminates [gold]Polaris[/gold]!",
+
+  "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.title": "Dawnbreaker Morningstar",
+  "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.description": "Costs [blue]1[/blue] less for each [gold]Star Orbit[/gold] you have.\nDeal {Damage:diff()} damage and apply {Fragile:diff()} [gold]Astral Fragile[/gold] to ALL enemies; in [gold]Polaris[/gold] or at [blue]5+[/blue] [gold]Star Orbit[/gold], ALL enemies lose {HpLoss:diff()} HP."
+}

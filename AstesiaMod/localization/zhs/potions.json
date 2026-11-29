@@ -1,0 +1,10 @@
+{
+  "ASTESIAMOD-STAR_ORBIT_ELIXIR.title": "星轨澄液",
+  "ASTESIAMOD-STAR_ORBIT_ELIXIR.description": "获得 [blue]{Orbit}[/blue] 层[gold]星轨[/gold]，并立即触发 [blue]1[/blue] 次[gold]星轨脉冲[/gold]。",
+
+  "ASTESIAMOD-ASTRAL_FRAGILE_FLASK.title": "星蚀药剂",
+  "ASTESIAMOD-ASTRAL_FRAGILE_FLASK.description": "对所有敌人施加 [blue]{Fragile}[/blue] 层[gold]星蚀[/gold]，并使其失去 [blue]{Damage}[/blue] 点生命。",
+
+  "ASTESIAMOD-POLARIS_DRAUGHT.title": "辉星合相饮",
+  "ASTESIAMOD-POLARIS_DRAUGHT.description": "立即点亮[gold]辉星[/gold]星兆，[gold]预见[/gold] [blue]{Scry}[/blue] 并抽 [blue]{Cards}[/blue] 张牌。"
+}

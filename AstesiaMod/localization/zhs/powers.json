@@ -1,0 +1,124 @@
+{
+  "ASTESIAMOD-STAR_ORBIT_POWER.title": "星轨",
+  "ASTESIAMOD-STAR_ORBIT_POWER.description": "默认上限 [blue]5[/blue] 层（硬上限 [blue]10[/blue] 层）。\n[gold]星轨脉冲[/gold]：触发[gold]攻防共振[/gold]或切换/刷新[gold]星兆[/gold]时（每回合限 [blue]2[/blue] 次），对随机敌人造成等同于层数的伤害并获得一半（向上取整）的[gold]格挡[/gold]。\n[gold]天体合相[/gold]：达到 [blue]5[/blue] 层时[gold]星兆[/gold]升级；超出 [blue]5[/blue] 层时回合末衰减 [blue]1[/blue] 层并使全体敌人失去等同于层数的生命。",
+  "ASTESIAMOD-STAR_ORBIT_POWER.smartDescription": "[gold]星轨脉冲[/gold]（每回合限 [blue]2[/blue] 次）：对随机敌人造成 [blue]{Amount}[/blue] 点伤害并获得半数（向上取整）[gold]格挡[/gold]。\n[blue]5[/blue] 层起激活[gold]天体合相[/gold]；超过 [blue]5[/blue] 层时回合末使全体敌人失去 [blue]{Amount}[/blue] 点生命并衰减 [blue]1[/blue] 层。",
+  "ASTESIAMOD-STAR_ORBIT_POWER.unleashedDescription": "默认上限 [blue]5[/blue] 层。\n[gold]星轨脉冲[/gold]：触发[gold]攻防共振[/gold]、切换/刷新[gold]星兆[/gold]或消耗[gold]星辰衍生牌[/gold]时，对随机敌人造成等同于层数的伤害并获得等量[gold]格挡[/gold]。\n[gold]天体合相[/gold]：达到 [blue]5[/blue] 层时[gold]星兆[/gold]全面升级；超出 [blue]5[/blue] 层时回合末衰减 [blue]1[/blue] 层并使全体敌人失去 [blue]2[/blue] 倍层数的生命。",
+  "ASTESIAMOD-STAR_ORBIT_POWER.unleashedSmartDescription": "[gold]星轨脉冲[/gold]：对随机敌人造成 [blue]{Amount}[/blue] 点伤害并获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]。\n[blue]5[/blue] 层起激活[gold]天体合相[/gold]；超过 [blue]5[/blue] 层时回合末使全体敌人失去 [blue]2[/blue]×[blue]{Amount}[/blue] 点生命并衰减 [blue]1[/blue] 层。",
+
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.title": "星蚀",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.description": "携带[gold]星蚀[/gold]的生物受到的攻击伤害提高 [blue]15%[/blue]，每回合结束减少 [blue]1[/blue] 层。",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.smartDescription": "受到的攻击伤害提高 [blue]15%[/blue]，持续 [blue]{Amount}[/blue] 个回合。",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.unleashedDescription": "携带[gold]星蚀[/gold]的生物受到的攻击伤害提高 [blue]25%[/blue]，每回合结束减少 [blue]1[/blue] 层。",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.unleashedSmartDescription": "受到的攻击伤害提高 [blue]25%[/blue]，持续 [blue]{Amount}[/blue] 个回合。",
+
+  "ASTESIAMOD-CONSTELLATION_LOCK_POWER.title": "星轨锚定",
+  "ASTESIAMOD-CONSTELLATION_LOCK_POWER.description": "回合开始时不会自动切换当前[gold]星兆[/gold]。",
+  "ASTESIAMOD-CONSTELLATION_LOCK_POWER.smartDescription": "接下来的 [blue]{Amount}[/blue] 个回合开始时锁定当前[gold]星兆[/gold]。",
+
+  "ASTESIAMOD-NEXT_ATTACK_BONUS_POWER.title": "剑光聚辉",
+  "ASTESIAMOD-NEXT_ATTACK_BONUS_POWER.description": "本回合你的下一张攻击牌造成额外伤害。",
+  "ASTESIAMOD-NEXT_ATTACK_BONUS_POWER.smartDescription": "本回合你的下一张攻击牌额外造成 [blue]{Amount}[/blue] 点伤害。",
+
+  "ASTESIAMOD-TAURUS_SIGN_POWER.title": "星兆 · 坚牛",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.description": "常态：技能牌额外获得 [blue]1[/blue] 点[gold]格挡[/gold]；本回合首次打出攻击牌额外获得 [blue]2[/blue] 点[gold]格挡[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：技能牌额外 [blue]+2[/blue] [gold]格挡[/gold]，每张攻击牌额外 [blue]+2[/blue] [gold]格挡[/gold]。",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.smartDescription": "常态：技能牌 [blue]+1[/blue] [gold]格挡[/gold]，首张攻击牌 [blue]+2[/blue] [gold]格挡[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：技能牌 [blue]+2[/blue] [gold]格挡[/gold]，每张攻击牌 [blue]+2[/blue] [gold]格挡[/gold]。",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.unleashedDescription": "常态：技能牌额外获得 [blue]2[/blue] 点[gold]格挡[/gold]；本回合首次打出攻击牌额外获得 [blue]2[/blue] 点[gold]格挡[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：技能牌额外 [blue]+4[/blue] [gold]格挡[/gold]，每张攻击牌额外 [blue]+3[/blue] [gold]格挡[/gold]。",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.unleashedSmartDescription": "常态：技能牌 [blue]+2[/blue] [gold]格挡[/gold]，首张攻击牌 [blue]+2[/blue] [gold]格挡[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：技能牌 [blue]+4[/blue] [gold]格挡[/gold]，每张攻击牌 [blue]+3[/blue] [gold]格挡[/gold]。",
+
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.title": "星兆 · 游禽",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.description": "常态：每打出 [blue]3[/blue] 张牌抽 [blue]1[/blue] 张牌（每回合限 [blue]1[/blue] 次）。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：每回合限 [blue]2[/blue] 次，首次触发额外回 [blue]1[/blue] 费。",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.smartDescription": "常态：每 [blue]3[/blue] 张牌抽 [blue]1[/blue] 张（限 [blue]1[/blue] 次/回合）。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：限 [blue]2[/blue] 次/回合，首次触发回 [blue]1[/blue] 费。",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.unleashedDescription": "常态：每打出 [blue]2[/blue] 张牌抽 [blue]1[/blue] 张牌（每回合限 [blue]2[/blue] 次），首次触发回 [blue]1[/blue] 费。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：每回合限 [blue]4[/blue] 次，前 [blue]2[/blue] 次触发各回 [blue]1[/blue] 费。",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.unleashedSmartDescription": "常态：每 [blue]2[/blue] 张牌抽 [blue]1[/blue] 张（限 [blue]2[/blue] 次/回合），首次回 [blue]1[/blue] 费。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：限 [blue]4[/blue] 次/回合，前 [blue]2[/blue] 次触发各回 [blue]1[/blue] 费。",
+
+  "ASTESIAMOD-DRACO_SIGN_POWER.title": "星兆 · 悍蛟",
+  "ASTESIAMOD-DRACO_SIGN_POWER.description": "常态：攻击牌伤害 [blue]+1[/blue]，本回合首次命中施加 [blue]1[/blue] 层[gold]星蚀[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：攻击牌伤害 [blue]+2[/blue]，每张攻击牌首次命中目标时施加 [blue]1[/blue] 层[gold]星蚀[/gold]。",
+  "ASTESIAMOD-DRACO_SIGN_POWER.smartDescription": "常态：攻击牌 [blue]+1[/blue] 伤，首击施加 [blue]1[/blue] [gold]星蚀[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：攻击牌 [blue]+2[/blue] 伤，每张攻击牌首次命中目标均施加 [blue]1[/blue] [gold]星蚀[/gold]。",
+  "ASTESIAMOD-DRACO_SIGN_POWER.unleashedDescription": "常态：攻击牌伤害 [blue]+2[/blue]，本回合首次命中施加 [blue]1[/blue] 层[gold]星蚀[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：攻击牌伤害 [blue]+4[/blue]，每次造成攻击伤害施加 [blue]1[/blue] 层[gold]星蚀[/gold]。",
+  "ASTESIAMOD-DRACO_SIGN_POWER.unleashedSmartDescription": "常态：攻击牌 [blue]+2[/blue] 伤，首击施加 [blue]1[/blue] [gold]星蚀[/gold]。\n[gold]天体合相[/gold]（[blue]5+[/blue] [gold]星轨[/gold]）：攻击牌 [blue]+4[/blue] 伤，每次攻击命中均施加 [blue]1[/blue] [gold]星蚀[/gold]。",
+
+  "ASTESIAMOD-POLARIS_SIGN_POWER.title": "星兆 · 辉星",
+  "ASTESIAMOD-POLARIS_SIGN_POWER.description": "同时激活[gold]坚牛[/gold]、[gold]游禽[/gold]与[gold]悍蛟[/gold]的全部星兆效果（随是否达到 [blue]5[/blue] 层[gold]星轨[/gold]同步进入[gold]天体合相[/gold]形态）。",
+  "ASTESIAMOD-POLARIS_SIGN_POWER.smartDescription": "同时激活[gold]坚牛[/gold]、[gold]游禽[/gold]与[gold]悍蛟[/gold]的全部效果，并在 [blue]5+[/blue] 层[gold]星轨[/gold]时同步强化为[gold]天体合相[/gold]形态。",
+
+  "ASTESIAMOD-CONSTELLATION_GUARD_POWER.title": "星座守护",
+  "ASTESIAMOD-CONSTELLATION_GUARD_POWER.description": "每打出一张攻击牌获得[gold]格挡[/gold]；每打出一张技能牌使下张攻击牌伤害提升。",
+  "ASTESIAMOD-CONSTELLATION_GUARD_POWER.smartDescription": "每打出一张攻击牌获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]；每打出一张技能牌使本回合下张攻击牌伤害 [blue]+{Amount}[/blue]。",
+
+  "ASTESIAMOD-ASTROLABE_CYCLE_POWER.title": "天体仪运转",
+  "ASTESIAMOD-ASTROLABE_CYCLE_POWER.description": "提高[gold]星轨[/gold]上限，并在每回合开始时获得 [blue]1[/blue] 层[gold]星轨[/gold]。",
+  "ASTESIAMOD-ASTROLABE_CYCLE_POWER.smartDescription": "[gold]星轨[/gold]上限 [blue]+{Amount}[/blue]。每回合开始时获得 [blue]1[/blue] 层[gold]星轨[/gold]。",
+
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.title": "未卜星图",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.description": "每次施加[gold]星蚀[/gold]层数 [blue]+1[/blue]；每张攻击牌首次命中带[gold]星蚀[/gold]的目标时，使其额外失去生命。",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.smartDescription": "每次施加[gold]星蚀[/gold]层数 [blue]+1[/blue]；每张攻击牌首次命中带[gold]星蚀[/gold]的目标时，使其额外失去 [blue]{Amount}[/blue] 点生命。",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.unleashedDescription": "每次施加[gold]星蚀[/gold]层数 [blue]+1[/blue]；带[gold]星蚀[/gold]的敌人造成伤害降低，且每次受到你的攻击伤害时失去生命。",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.unleashedSmartDescription": "每次施加[gold]星蚀[/gold]层数 [blue]+1[/blue]；带[gold]星蚀[/gold]的敌人攻击伤害降低 [blue]{Amount}%[/blue]，且每次受到你的攻击伤害时额外失去 [blue]{Amount:cond:>=20?4|3}[/blue] 点生命。",
+
+  "ASTESIAMOD-STAR_SURGE_POWER.title": "星涌时刻",
+  "ASTESIAMOD-STAR_SURGE_POWER.description": "每当你切换[gold]星兆[/gold]时（每回合限 [blue]2[/blue] 次），获得 [blue]0[/blue] 费[gold]星辰衍生牌[/gold]。",
+  "ASTESIAMOD-STAR_SURGE_POWER.smartDescription": "每回合前 [blue]2[/blue] 次切换[gold]星兆[/gold]时，将 [blue]1[/blue] 张随机[gold]星辰衍生牌[/gold]加入手牌{Amount:cond:>1?（从3张中发现1张）|}。",
+  "ASTESIAMOD-STAR_SURGE_POWER.unleashedDescription": "每当你切换[gold]星兆[/gold]时，获得 [blue]0[/blue] 费[gold]星辰衍生牌[/gold]。",
+  "ASTESIAMOD-STAR_SURGE_POWER.unleashedSmartDescription": "每当你切换[gold]星兆[/gold]时，将 [blue]1[/blue] 张随机[gold]星辰衍生牌[/gold]加入手牌{Amount:cond:>1?（从3张中发现1张）|}。",
+
+  "ASTESIAMOD-TWIN_STARS_POWER.title": "双星相依",
+  "ASTESIAMOD-TWIN_STARS_POWER.description": "每当你交替打出攻击牌与技能牌时，使随机敌人失去生命。",
+  "ASTESIAMOD-TWIN_STARS_POWER.smartDescription": "每当你交替打出攻击牌与技能牌时，使随机敌人失去 [blue]{Amount}[/blue] 点生命（每回合至多触发 [blue]{Amount:cond:>=3?4|3}[/blue] 次）。",
+  "ASTESIAMOD-TWIN_STARS_POWER.unleashedSmartDescription": "每当你交替打出攻击牌与技能牌时，使随机敌人失去 [blue]{Amount}[/blue] 点生命（每回合至多触发 [blue]{Amount:cond:>=5?6|4}[/blue] 次）。",
+
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.title": "群星见证过往",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.description": "每回合开始时[gold]预见[/gold]；当你通过[gold]预见[/gold]弃牌时，使本回合下张牌额外打出一次。",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.smartDescription": "每回合开始时[gold]预见[/gold]牌库顶 [blue]{Amount}[/blue]+1 张牌；每回合前 [blue]{Amount}[/blue] 次通过[gold]预见[/gold]弃牌时，使本回合打出的下张牌额外触发 [blue]1[/blue] 次。",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.unleashedDescription": "每回合开始时[gold]预见[/gold]；当你通过[gold]预见[/gold]弃牌时，获得能量并使下张牌额外打出一次。",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.unleashedSmartDescription": "每回合开始时[gold]预见[/gold]牌库顶 [blue]{Amount}[/blue]+2 张牌；每回合前 [blue]{Amount}[/blue] 次通过[gold]预见[/gold]弃牌时，获得 [blue]1[/blue] 点能量并使本回合打出的下张牌额外触发 [blue]1[/blue] 次。",
+
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.title": "我之剑光，即为星光",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.description": "[gold]星轨[/gold]上限 [blue]+3[/blue]；消耗[gold]星轨[/gold]时获得[gold]格挡[/gold]，且每回合首次消耗[gold]星轨[/gold]返还 [blue]1[/blue] 层。",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.smartDescription": "[gold]星轨[/gold]上限 [blue]+3[/blue]（硬上限 [blue]10[/blue]）；每当你消耗[gold]星轨[/gold]时获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]，每回合首次消耗时返还 [blue]1[/blue] 层[gold]星轨[/gold]。",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.unleashedDescription": "解除[gold]星轨[/gold]上限；每当你消耗[gold]星轨[/gold]时，返还 [blue]1[/blue] 层[gold]星轨[/gold]并获得[gold]格挡[/gold]。",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.unleashedSmartDescription": "解除[gold]星轨[/gold]硬上限；每当你消耗[gold]星轨[/gold]时，返还 [blue]1[/blue] 层[gold]星轨[/gold]并获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]。",
+
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.title": "殿堂上的游禽",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.description": "每回合开始时同时点亮 [blue]2[/blue] 个随机[gold]星兆[/gold]；每回合前 [blue]2[/blue] 次切换[gold]星兆[/gold]时对所有敌人施加 [blue]1[/blue] 层[gold]星蚀[/gold]并抽 [blue]1[/blue] 张牌。",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.smartDescription": "每回合开始时点亮 [blue]2[/blue] 个随机[gold]星兆[/gold]；每回合前 [blue]2[/blue] 次切换[gold]星兆[/gold]时对所有敌人施加 [blue]1[/blue] 层[gold]星蚀[/gold]并抽 [blue]1[/blue] 张牌。",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.unleashedDescription": "每回合开始时同时点亮 [blue]2[/blue] 个随机[gold]星兆[/gold]；每次切换[gold]星兆[/gold]时对所有敌人施加 [blue]2[/blue] 层[gold]星蚀[/gold]并抽 [blue]1[/blue] 张牌。",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.unleashedSmartDescription": "每回合开始时点亮 [blue]2[/blue] 个随机[gold]星兆[/gold]；每次切换[gold]星兆[/gold]时对所有敌人施加 [blue]2[/blue] 层[gold]星蚀[/gold]并抽 [blue]1[/blue] 张牌。",
+
+  "ASTESIAMOD-STARLIGHT_REFLECTION_POWER.title": "星辉返照",
+  "ASTESIAMOD-STARLIGHT_REFLECTION_POWER.description": "下回合开始前受到攻击伤害时，使攻击者失去生命并施加 [blue]1[/blue] 层[gold]星蚀[/gold]。",
+  "ASTESIAMOD-STARLIGHT_REFLECTION_POWER.smartDescription": "下回合开始前受到攻击伤害时，使攻击者失去 [blue]{Amount}[/blue] 点生命并施加 [blue]1[/blue] 层[gold]星蚀[/gold]。",
+
+  "ASTESIAMOD-CEREMONIAL_STANCE_POWER.title": "礼仪剑势",
+  "ASTESIAMOD-CEREMONIAL_STANCE_POWER.description": "每当你获得[gold]星轨[/gold]时，获得[gold]格挡[/gold]。",
+  "ASTESIAMOD-CEREMONIAL_STANCE_POWER.smartDescription": "每当你获得 [blue]1[/blue] 层[gold]星轨[/gold]时，获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]。",
+
+  "ASTESIAMOD-RHINE_STUDY_POWER.title": "莱茵文献考",
+  "ASTESIAMOD-RHINE_STUDY_POWER.description": "每当你完成[gold]预见[/gold]后，获得[gold]格挡[/gold]。",
+  "ASTESIAMOD-RHINE_STUDY_POWER.smartDescription": "每当你完成[gold]预见[/gold]后，获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]。",
+
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.title": "星核守望",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.description": "回合开始时依[gold]星轨[/gold]层数获得[gold]格挡[/gold]；满 [blue]5[/blue] 层[gold]星轨[/gold]触发[gold]攻防共振[/gold]时获得 [blue]1[/blue] 点能量。",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.smartDescription": "每回合开始时，每有 [blue]1[/blue] 层[gold]星轨[/gold]获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]；满 [blue]5[/blue] 层[gold]星轨[/gold]触发[gold]攻防共振[/gold]时获得 [blue]1[/blue] 点能量。",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.unleashedDescription": "回合开始时依[gold]星轨[/gold]层数获得[gold]格挡[/gold]；触发[gold]攻防共振[/gold]时获得 [blue]1[/blue] 点能量。",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.unleashedSmartDescription": "每回合开始时，每有 [blue]1[/blue] 层[gold]星轨[/gold]获得 [blue]{Amount}[/blue] 点[gold]格挡[/gold]；触发[gold]攻防共振[/gold]时获得 [blue]1[/blue] 点能量。",
+
+  "ASTESIAMOD-STARRY_MARVEL_POWER.title": "星海奇观",
+  "ASTESIAMOD-STARRY_MARVEL_POWER.description": "每回合开始时获得 [blue]1[/blue] 张[gold]星辰衍生牌[/gold]；打出 [blue]0[/blue] 费牌时使随机敌人失去生命。",
+  "ASTESIAMOD-STARRY_MARVEL_POWER.smartDescription": "每回合开始时将 [blue]1[/blue] 张{Amount:cond:>=3?已升级的|}[gold]星辰衍生牌[/gold]加入手牌；每打出 [blue]0[/blue] 费牌使随机敌人失去 [blue]{Amount}[/blue] 点生命。",
+  "ASTESIAMOD-STARRY_MARVEL_POWER.unleashedSmartDescription": "每回合开始时将 [blue]1[/blue] 张{Amount:cond:>=5?已升级的|}[gold]星辰衍生牌[/gold]加入手牌；每打出 [blue]0[/blue] 费牌使随机敌人失去 [blue]{Amount}[/blue] 点生命。",
+
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.title": "启明与复耀",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.description": "触发[gold]攻防共振[/gold]时额外获得[gold]星轨[/gold]、[gold]格挡[/gold]并对所有敌人施加[gold]星蚀[/gold]。",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.smartDescription": "每回合触发[gold]攻防共振[/gold]时，额外获得 [blue]{Amount}[/blue] 层[gold]星轨[/gold]、对所有敌人施加 [blue]{Amount}[/blue] 层[gold]星蚀[/gold]并获得 [blue]3[/blue]×[blue]{Amount}[/blue] 点[gold]格挡[/gold]。",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.unleashedSmartDescription": "每回合触发[gold]攻防共振[/gold]时，额外获得 [blue]{Amount}[/blue] 层[gold]星轨[/gold]、对所有敌人施加 [blue]{Amount}[/blue] 层[gold]星蚀[/gold]并获得 [blue]4[/blue]×[blue]{Amount}[/blue] 点[gold]格挡[/gold]。",
+
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.title": "星穹万象图",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.description": "每次切换[gold]星兆[/gold]时获得[gold]星轨[/gold]与[gold]格挡[/gold]；每累计切换 [blue]4[/blue] 次直接点亮[gold]辉星[/gold]。",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.smartDescription": "每次切换[gold]星兆[/gold]时获得 [blue]{Amount}[/blue] 层[gold]星轨[/gold]与 [blue]2[/blue]×[blue]{Amount}[/blue] 点[gold]格挡[/gold]；本场战斗每累计切换 [blue]4[/blue] 次自动点亮[gold]辉星[/gold]。",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.unleashedDescription": "每次切换[gold]星兆[/gold]时获得[gold]星轨[/gold]与[gold]格挡[/gold]；每累计切换 [blue]3[/blue] 次直接点亮[gold]辉星[/gold]。",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.unleashedSmartDescription": "每次切换[gold]星兆[/gold]时获得 [blue]{Amount}[/blue] 层[gold]星轨[/gold]与 [blue]4[/blue]×[blue]{Amount}[/blue] 点[gold]格挡[/gold]；本场战斗每累计切换 [blue]3[/blue] 次自动点亮[gold]辉星[/gold]。",
+
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.title": "轨能透支",
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.description": "本回合结束时失去一定层数的[gold]星轨[/gold]。",
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.smartDescription": "本回合结束时失去至多 [blue]{Amount}[/blue] 层[gold]星轨[/gold]。"
+}

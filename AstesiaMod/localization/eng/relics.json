@@ -1,0 +1,37 @@
+{
+  "ASTESIAMOD-UBICA_ASTROLABE_RELIC.title": "Ubica Astrolabe",
+  "ASTESIAMOD-UBICA_ASTROLABE_RELIC.description": "At the start of each turn, illuminate a random basic [gold]Constellation[/gold] ([gold]Taurus[/gold]/[gold]Cygnus[/gold]/[gold]Draco[/gold]).\nThe first time each turn you both [gold]deal Attack damage[/gold] and [gold]gain Block[/gold], gain [blue]1[/blue] [gold]Star Orbit[/gold] and trigger [blue]1[/blue] [gold]Orbit Pulse[/gold].",
+  "ASTESIAMOD-UBICA_ASTROLABE_RELIC.flavor": "\"The craft behind this armillary sphere is a secret, unless your offer is right...\"",
+
+  "ASTESIAMOD-TRUTH_ASTROLABE_RELIC.title": "Astrolabe of Truth",
+  "ASTESIAMOD-TRUTH_ASTROLABE_RELIC.description": "Replaces [gold]Ubica Astrolabe[/gold].\nIlluminate [gold]Polaris[/gold] on Turn 1 of combat; [gold]Star Orbit[/gold] cap [blue]+2[/blue] (becomes [blue]7[/blue]).\nThe first time each turn you both [gold]deal Attack damage[/gold] and [gold]gain Block[/gold], gain [blue]1[/blue] [gold]Star Orbit[/gold] and trigger [blue]1[/blue] [gold]Orbit Pulse[/gold].",
+  "ASTESIAMOD-TRUTH_ASTROLABE_RELIC.flavor": "Generations of scholars measured error after error until the true vault of heaven emerged.",
+
+  "ASTESIAMOD-MORNING_ALARM_RELIC.title": "Astesia's Little Alarm",
+  "ASTESIAMOD-MORNING_ALARM_RELIC.description": "At the start of Turn [blue]2[/blue] of each combat, gain {Energy:energyIcons()}.",
+  "ASTESIAMOD-MORNING_ALARM_RELIC.unleashedDescription": "At the start of Turn [blue]2[/blue] of each combat, gain {Energy:energyIcons()} and draw [blue]{Cards}[/blue] card.",
+  "ASTESIAMOD-MORNING_ALARM_RELIC.flavor": "\"She is the starry sky—and also your morning alarm.\"",
+
+  "ASTESIAMOD-ELENA_BADGE_RELIC.title": "Elena's Star Badge",
+  "ASTESIAMOD-ELENA_BADGE_RELIC.description": "Whenever you apply [gold]Astral Fragile[/gold], cause a random enemy to lose [blue]{Damage}[/blue] HP.",
+  "ASTESIAMOD-ELENA_BADGE_RELIC.flavor": "Bound together by their differences. Her sister's lab badge gleams quietly.",
+
+  "ASTESIAMOD-STAR_CHART_FRAGMENT_RELIC.title": "Star-Chart Fragment",
+  "ASTESIAMOD-STAR_CHART_FRAGMENT_RELIC.description": "Increase all your [gold]Scry[/gold] amounts by [blue]{ScryBonus}[/blue].\nThe first time each turn you discard at least [blue]1[/blue] card via [gold]Scry[/gold], gain [blue]{Block}[/blue] [gold]Block[/gold].",
+  "ASTESIAMOD-STAR_CHART_FRAGMENT_RELIC.flavor": "Tattered pages of Columbian astronomical notes, smudged with tea and graphite equations.",
+
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.title": "Uncharted Map Prototype",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.description": "Enemies with [gold]Astral Fragile[/gold] take [blue]25%[/blue] more damage from your Attacks instead of 15%.\nThe first time you apply [gold]Astral Fragile[/gold] each combat, apply [blue]{ExtraFragile}[/blue] extra stack.",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.unleashedDescription": "Enemies with [gold]Astral Fragile[/gold] take [blue]35%[/blue] more damage from your Attacks instead of 25%.\nThe first time you apply [gold]Astral Fragile[/gold] each combat, apply [blue]{ExtraFragile}[/blue] extra stack.",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.flavor": "\"The hollow over Trimounts is not the truth itself, but a doorway open to all who gaze upward.\"",
+
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.title": "Warfarin's Sample Vial",
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.description": "The [blue]2nd[/blue] time you trigger [gold]Starlight Resonance[/gold] each combat, heal [blue]{Heal}[/blue] HP.",
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.unleashedDescription": "The [blue]2nd[/blue] time you trigger [gold]Starlight Resonance[/gold] each combat, heal [blue]{Heal}[/blue] HP and gain {Energy:energyIcons()}.",
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.flavor": "\"Dr. Warfarin is on duty today? Er... perhaps I should come back another time.\"",
+
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.title": "Shining Steps Ticket",
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.description": "The first time each turn you actively switch [gold]Constellations[/gold], draw [blue]{Cards}[/blue] card.",
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.unleashedDescription": "The first time each turn you actively switch [gold]Constellations[/gold], gain {Energy:energyIcons()} and draw [blue]{Cards}[/blue] card.",
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.flavor": "\"Modesty for the crowd, pride in my voice—tonight, I shine alone.\""
+}

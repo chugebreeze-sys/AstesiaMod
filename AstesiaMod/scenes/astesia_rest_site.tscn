@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[node name="AstesiaRestSiteCharacter" type="Node2D"]
+
+[node name="ControlRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 2
+
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -110.0
+offset_top = -250.0
+offset_right = 110.0
+offset_bottom = 20.0
+
+[node name="ThoughtBubbleLeft" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -85.0
+offset_top = -235.0
+offset_right = -85.0
+offset_bottom = -235.0
+
+[node name="ThoughtBubbleRight" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 85.0
+offset_top = -235.0
+offset_right = 85.0
+offset_bottom = -235.0

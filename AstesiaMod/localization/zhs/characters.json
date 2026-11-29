@@ -1,0 +1,17 @@
+{
+  "ASTESIAMOD-ASTESIA.title": "星极",
+  "ASTESIAMOD-ASTESIA.titleObject": "星极",
+  "ASTESIAMOD-ASTESIA.description": "前莱茵生命文献学顾问，来自哥伦比亚的星象学者。\n左手天球仪占测四象星兆，右手源石剑以[gold]攻防共振[/gold]护佑战线。",
+  "ASTESIAMOD-ASTESIA.pronounObject": "她",
+  "ASTESIAMOD-ASTESIA.possessiveAdjective": "她的",
+  "ASTESIAMOD-ASTESIA.pronounPossessive": "她的",
+  "ASTESIAMOD-ASTESIA.pronounSubject": "她",
+  "ASTESIAMOD-ASTESIA.goldMonologue": "[sine]星辰总能等价交换世间万物……这些金币，也会有它的用武之地。[/sine]",
+  "ASTESIAMOD-ASTESIA.eventDeathPrevention": "好累……但是，还不能倒下……",
+  "ASTESIAMOD-ASTESIA.aromaPrinciple": "[sine][blue]……夜晚总会结束，群星也终将落幕……[/blue][/sine]",
+  "ASTESIAMOD-ASTESIA.cardsModifierTitle": "星极卡牌",
+  "ASTESIAMOD-ASTESIA.cardsModifierDescription": "星极的卡牌现在会出现在奖励和商店中。",
+  "ASTESIAMOD-ASTESIA.banter.alive.endTurnPing": "茶已经备好了，还是先稳住阵线吧。",
+  "ASTESIAMOD-ASTESIA.banter.dead.endTurnPing": "就算星辰微弱……我也不会停止注视你们的战线。",
+  "ASTESIAMOD-ASTESIA.unlockText": "使用[pink]{Prerequisite}[/pink]进行一局游戏来解锁这个角色。"
+}

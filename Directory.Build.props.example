@@ -1,0 +1,10 @@
+<Project>
+    <PropertyGroup>
+        <!-- Copy this file to Directory.Build.props and set your local paths. -->
+        <!-- Slay the Spire 2 uses MegaDot / Godot 4.5.1 Mono; newer Godot versions produce incompatible .pck files. -->
+        <GodotPath>C:/path/to/Godot_v4.5.1-stable_mono_win64_console.exe</GodotPath>
+
+        <!-- Optional: override auto-detected Slay the Spire 2 install directory -->
+        <!-- <Sts2Path>C:/Program Files (x86)/Steam/steamapps/common/Slay the Spire 2</Sts2Path> -->
+    </PropertyGroup>
+</Project>

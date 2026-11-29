@@ -1,0 +1,37 @@
+{
+  "ASTESIAMOD-UBICA_ASTROLABE_RELIC.title": "乌比卡天球仪",
+  "ASTESIAMOD-UBICA_ASTROLABE_RELIC.description": "每回合开始时，随机点亮一种基础[gold]星兆[/gold]（[gold]坚牛[/gold]/[gold]游禽[/gold]/[gold]悍蛟[/gold]）。\n每回合首次同时完成了[gold]造成攻击伤害[/gold]与[gold]获得格挡[/gold]时，获得 [blue]1[/blue] 层[gold]星轨[/gold]并触发 [blue]1[/blue] 次[gold]星轨脉冲[/gold]。",
+  "ASTESIAMOD-UBICA_ASTROLABE_RELIC.flavor": "“天球仪的制造技术是个秘密，但只要出价合适……”",
+
+  "ASTESIAMOD-TRUTH_ASTROLABE_RELIC.title": "真理天球仪",
+  "ASTESIAMOD-TRUTH_ASTROLABE_RELIC.description": "替换[gold]乌比卡天球仪[/gold]。\n每场战斗第 [blue]1[/blue] 回合直接点亮[gold]辉星[/gold]，此后每回合随机点亮基础[gold]星兆[/gold]；[gold]星轨[/gold]上限 [blue]+2[/blue]（变为 [blue]7[/blue]）。\n每回合首次同时完成了[gold]造成攻击伤害[/gold]与[gold]获得格挡[/gold]时，获得 [blue]1[/blue] 层[gold]星轨[/gold]并触发 [blue]1[/blue] 次[gold]星轨脉冲[/gold]。",
+  "ASTESIAMOD-TRUTH_ASTROLABE_RELIC.flavor": "历代学者日复一日观测星空，最终在误差中窥见了真实的苍穹。",
+
+  "ASTESIAMOD-MORNING_ALARM_RELIC.title": "星极的小闹钟",
+  "ASTESIAMOD-MORNING_ALARM_RELIC.description": "每场战斗的第 [blue]2[/blue] 回合开始时，获得 {Energy:energyIcons()}。",
+  "ASTESIAMOD-MORNING_ALARM_RELIC.unleashedDescription": "每场战斗的第 [blue]2[/blue] 回合开始时，获得 {Energy:energyIcons()} 并抽 [blue]{Cards}[/blue] 张牌。",
+  "ASTESIAMOD-MORNING_ALARM_RELIC.flavor": "“她是星空，也是你的小闹钟。”",
+
+  "ASTESIAMOD-ELENA_BADGE_RELIC.title": "埃琳娜的星芒徽章",
+  "ASTESIAMOD-ELENA_BADGE_RELIC.description": "每当你对敌人施加[gold]星蚀[/gold]时，使一名随机敌人失去 [blue]{Damage}[/blue] 点生命。",
+  "ASTESIAMOD-ELENA_BADGE_RELIC.flavor": "因为相异，所以相依。妹妹的实验徽章总是静静亮着微光。",
+
+  "ASTESIAMOD-STAR_CHART_FRAGMENT_RELIC.title": "星图残页",
+  "ASTESIAMOD-STAR_CHART_FRAGMENT_RELIC.description": "你的所有[gold]预见[/gold]数量 [blue]+{ScryBonus}[/blue]。\n每回合首次通过[gold]预见[/gold]弃置至少 [blue]1[/blue] 张牌时，获得 [blue]{Block}[/blue] 点[gold]格挡[/gold]。",
+  "ASTESIAMOD-STAR_CHART_FRAGMENT_RELIC.flavor": "哥伦比亚天文学者的残旧笔记，批注处还留着茶渍与铅笔算式。",
+
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.title": "未卜星图·原型仪",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.description": "携带[gold]星蚀[/gold]的敌人受到来自你的攻击伤害提高至 [blue]25%[/blue]（原为 15%）。\n每场战斗首次施加[gold]星蚀[/gold]时，额外施加 [blue]{ExtraFragile}[/blue] 层。",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.unleashedDescription": "携带[gold]星蚀[/gold]的敌人受到来自你的攻击伤害提高至 [blue]35%[/blue]（原为 25%）。\n每场战斗首次施加[gold]星蚀[/gold]时，额外施加 [blue]{ExtraFragile}[/blue] 层。",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_PROTOTYPE_RELIC.flavor": "“特里蒙的空洞并非真相本身，而是一扇人人都能窥探的门扉。”",
+
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.title": "华法琳的采样管",
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.description": "每场战斗中，当你累计第 [blue]2[/blue] 次触发[gold]攻防共振[/gold]时，回复 [blue]{Heal}[/blue] 点生命。",
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.unleashedDescription": "每场战斗中，当你累计第 [blue]2[/blue] 次触发[gold]攻防共振[/gold]时，回复 [blue]{Heal}[/blue] 点生命并获得 {Energy:energyIcons()}。",
+  "ASTESIAMOD-WARFARIN_SAMPLE_TUBE_RELIC.flavor": "“今天的当班医师是华法琳小姐？呃，还是过段时间再看吧。”",
+
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.title": "闪耀阶梯门票",
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.description": "每回合首次主动切换[gold]星兆[/gold]时，抽 [blue]{Cards}[/blue] 张牌。",
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.unleashedDescription": "每回合首次主动切换[gold]星兆[/gold]时，获得 {Energy:energyIcons()} 并抽 [blue]{Cards}[/blue] 张牌。",
+  "ASTESIAMOD-SHINING_STEPS_TICKET_RELIC.flavor": "“谦逊留给观众，骄傲发自歌喉，此夜，唯我璀璨。”"
+}

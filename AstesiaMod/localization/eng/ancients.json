@@ -1,0 +1,19 @@
+{
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-0r.char": "Even at the Spire's summit where no astrolabe reaches, the light of my blade remains starlight.",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-0r.next": "Continue",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-1r.ancient": "Curious. You seek to measure my Spire with an Originium blade and forgotten constellations?",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-attack": "Both",
+
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-0r.char": "The fainter the stars answer, the clearer I must see the sky behind you.",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-0r.next": "Continue",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-1r.ancient": "Then prove with your sword-rite whether ancient astrology merits an answer.",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-attack": "Both",
+
+  "NEOW.talk.ASTESIAMOD-ASTESIA.0-0.char": "This starless abyss... Doctor, Elena, are you safe?",
+  "NEOW.talk.ASTESIAMOD-ASTESIA.0-0.next": "Continue",
+  "NEOW.talk.ASTESIAMOD-ASTESIA.0-1.ancient": "...A Liberi scholar guided by distant light... The Spire grants no free prophecies, only a blade to reforge fate.",
+  "NEOW.talk.ASTESIAMOD-ASTESIA.1-0r.ancient": "...The astrolabe turns once more... Go, and set your orbits in motion...",
+
+  "DARV.talk.ASTESIAMOD-ASTESIA.0-0.ancient": "Oh! A fine Columbian astrolabe and a glowing Originium blade! Let me find a relic worthy of your craft!",
+  "DARV.talk.ASTESIAMOD-ASTESIA.1-0r.ancient": "They say astrologers know equivalent exchange best—every trinket here is weighed by starlight!"
+}

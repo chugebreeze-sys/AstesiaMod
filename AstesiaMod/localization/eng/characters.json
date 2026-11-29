@@ -1,0 +1,17 @@
+{
+  "ASTESIAMOD-ASTESIA.title": "Astesia",
+  "ASTESIAMOD-ASTESIA.titleObject": "Astesia",
+  "ASTESIAMOD-ASTESIA.description": "A Columbian astrologer and former Rhine Lab philological consultant.\nWields an astrolabe and Arts sword to unite [gold]Offense & Defense[/gold] through Starlight Resonance.",
+  "ASTESIAMOD-ASTESIA.pronounObject": "her",
+  "ASTESIAMOD-ASTESIA.possessiveAdjective": "her",
+  "ASTESIAMOD-ASTESIA.pronounPossessive": "hers",
+  "ASTESIAMOD-ASTESIA.pronounSubject": "she",
+  "ASTESIAMOD-ASTESIA.goldMonologue": "[sine]Everything in this world can be exchanged at fair value... perhaps even these coins.[/sine]",
+  "ASTESIAMOD-ASTESIA.eventDeathPrevention": "So tired... but I cannot fall just yet...",
+  "ASTESIAMOD-ASTESIA.aromaPrinciple": "[sine][blue]...The night always ends, and the stars too must take their curtain call...[/blue][/sine]",
+  "ASTESIAMOD-ASTESIA.cardsModifierTitle": "Astesia Cards",
+  "ASTESIAMOD-ASTESIA.cardsModifierDescription": "Astesia's cards can now appear in rewards and shops.",
+  "ASTESIAMOD-ASTESIA.banter.alive.endTurnPing": "The tea is already prepared. Let us hold the line first.",
+  "ASTESIAMOD-ASTESIA.banter.dead.endTurnPing": "Even as my stars dim... I am still watching over your line.",
+  "ASTESIAMOD-ASTESIA.unlockText": "Complete a run as [pink]{Prerequisite}[/pink] to unlock this character."
+}

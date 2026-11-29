@@ -1,0 +1,5 @@
+[gd_scene format=3]
+
+[node name="AstesiaMerchantCharacter" type="Node2D"]
+
+[node name="AstesiaMerchantAnchor" type="Node2D" parent="."]

@@ -1,0 +1,19 @@
+{
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-0r.char": "即便在天球仪无法测算的高塔尽头，我之剑光，依旧即为星光。",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-0r.next": "继续",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-1r.ancient": "有趣。你手中的源石剑，倒想借星象来丈量我这座尖塔吗？",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.0-attack": "Both",
+
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-0r.char": "群星的回应越是微弱，我越要亲手看清你背后的苍穹。",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-0r.next": "继续",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-1r.ancient": "那就用你的剑仪证明，古老的占星学是否配得上答案吧。",
+  "THE_ARCHITECT.talk.ASTESIAMOD-ASTESIA.1-attack": "Both",
+
+  "NEOW.talk.ASTESIAMOD-ASTESIA.0-0.char": "这片没有星辰的深渊……博士，埃琳娜，你们还好吗？",
+  "NEOW.talk.ASTESIAMOD-ASTESIA.0-0.next": "继续",
+  "NEOW.talk.ASTESIAMOD-ASTESIA.0-1.ancient": "……被星光指引而来的黎博利学者啊……高塔不会给你免费的占卜，但能给你重铸命运的剑。",
+  "NEOW.talk.ASTESIAMOD-ASTESIA.1-0r.ancient": "……天球仪的指针又一次偏转了……去吧，让你的星轨再次运转起来……",
+
+  "DARV.talk.ASTESIAMOD-ASTESIA.0-0.ancient": "喔！精致的哥伦比亚天球仪，还有一柄会发光的源石剑！让我挑件配得上你的藏品！",
+  "DARV.talk.ASTESIAMOD-ASTESIA.1-0r.ancient": "听说你们占星师最懂等价交换了——我这儿的宝贝可都是按星辰重量算的！"
+}

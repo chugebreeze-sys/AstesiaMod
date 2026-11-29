@@ -1,0 +1,124 @@
+{
+  "ASTESIAMOD-STAR_ORBIT_POWER.title": "Star Orbit",
+  "ASTESIAMOD-STAR_ORBIT_POWER.description": "Default cap is [blue]5[/blue] (hard cap [blue]10[/blue]).\n[gold]Orbit Pulse[/gold]: Triggered on [gold]Resonance[/gold] or [gold]Constellation[/gold] switch/refresh (max [blue]2[/blue]/turn)—deals damage equal to stacks to a random enemy and gains half as much [gold]Block[/gold] (rounded up).\nAt [blue]5+[/blue] stacks: upgrades [gold]Constellations[/gold] ([gold]Conjunction[/gold]). Above [blue]5[/blue]: decays by [blue]1[/blue] at turn end and causes ALL enemies to lose HP equal to stacks.",
+  "ASTESIAMOD-STAR_ORBIT_POWER.smartDescription": "[gold]Orbit Pulse[/gold] (max [blue]2[/blue]/turn): Deal [blue]{Amount}[/blue] damage to a random enemy and gain half (rounded up) [gold]Block[/gold].\nAt [blue]5+[/blue] stacks: [gold]Conjunction[/gold]. Above [blue]5[/blue]: ALL enemies lose [blue]{Amount}[/blue] HP at turn end and stacks decay by [blue]1[/blue].",
+  "ASTESIAMOD-STAR_ORBIT_POWER.unleashedDescription": "Default cap is [blue]5[/blue].\n[gold]Orbit Pulse[/gold]: Triggered on [gold]Resonance[/gold], [gold]Constellation[/gold] switch/refresh, or exhausting a [gold]Starlight Token[/gold]—deals damage equal to stacks to a random enemy and gains equal [gold]Block[/gold].\nAt [blue]5+[/blue] stacks: upgrades [gold]Constellations[/gold] ([gold]Conjunction[/gold]). Above [blue]5[/blue]: decays by [blue]1[/blue] at turn end and causes ALL enemies to lose [blue]2x[/blue] stacks HP.",
+  "ASTESIAMOD-STAR_ORBIT_POWER.unleashedSmartDescription": "[gold]Orbit Pulse[/gold]: Deal [blue]{Amount}[/blue] damage to a random enemy and gain [blue]{Amount}[/blue] [gold]Block[/gold].\nAt [blue]5+[/blue] stacks: [gold]Conjunction[/gold]. Above [blue]5[/blue]: ALL enemies lose [blue]2[/blue]x[blue]{Amount}[/blue] HP at turn end and stacks decay by [blue]1[/blue].",
+
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.title": "Astral Fragile",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.description": "Afflicted targets take [blue]15%[/blue] more Attack damage. Decreases by [blue]1[/blue] each turn.",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.smartDescription": "Takes [blue]15%[/blue] more Attack damage for [blue]{Amount}[/blue] turn(s).",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.unleashedDescription": "Afflicted targets take [blue]25%[/blue] more Attack damage. Decreases by [blue]1[/blue] each turn.",
+  "ASTESIAMOD-ASTRAL_FRAGILE_POWER.unleashedSmartDescription": "Takes [blue]25%[/blue] more Attack damage for [blue]{Amount}[/blue] turn(s).",
+
+  "ASTESIAMOD-CONSTELLATION_LOCK_POWER.title": "Orbit Anchor",
+  "ASTESIAMOD-CONSTELLATION_LOCK_POWER.description": "Prevents automatic [gold]Constellation[/gold] rotation at the start of your turn.",
+  "ASTESIAMOD-CONSTELLATION_LOCK_POWER.smartDescription": "Locks your current [gold]Constellation[/gold] for [blue]{Amount}[/blue] turn(s).",
+
+  "ASTESIAMOD-NEXT_ATTACK_BONUS_POWER.title": "Starlight Focus",
+  "ASTESIAMOD-NEXT_ATTACK_BONUS_POWER.description": "Your next Attack this turn deals bonus damage.",
+  "ASTESIAMOD-NEXT_ATTACK_BONUS_POWER.smartDescription": "Your next Attack this turn deals [blue]+{Amount}[/blue] damage.",
+
+  "ASTESIAMOD-TAURUS_SIGN_POWER.title": "Constellation: Taurus",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.description": "Normal: Skills grant [blue]+1[/blue] [gold]Block[/gold]; first Attack grants [blue]+2[/blue] [gold]Block[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue] Orbit): Skills grant [blue]+2[/blue] [gold]Block[/gold]; every Attack grants [blue]+2[/blue] [gold]Block[/gold].",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.smartDescription": "Normal: Skills [blue]+1[/blue] [gold]Block[/gold], first Attack [blue]+2[/blue] [gold]Block[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue]): Skills [blue]+2[/blue] [gold]Block[/gold], every Attack [blue]+2[/blue] [gold]Block[/gold].",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.unleashedDescription": "Normal: Skills grant [blue]+2[/blue] [gold]Block[/gold]; first Attack grants [blue]+2[/blue] [gold]Block[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue] Orbit): Skills grant [blue]+4[/blue] [gold]Block[/gold]; every Attack grants [blue]+3[/blue] [gold]Block[/gold].",
+  "ASTESIAMOD-TAURUS_SIGN_POWER.unleashedSmartDescription": "Normal: Skills [blue]+2[/blue] [gold]Block[/gold], first Attack [blue]+2[/blue] [gold]Block[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue]): Skills [blue]+4[/blue] [gold]Block[/gold], every Attack [blue]+3[/blue] [gold]Block[/gold].",
+
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.title": "Constellation: Cygnus",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.description": "Normal: Every [blue]3[/blue] cards draw [blue]1[/blue] (max [blue]1[/blue]/turn).\n[gold]Conjunction[/gold] ([blue]5+[/blue] Orbit): Max [blue]2[/blue]/turn; first trigger also grants [blue]1[/blue] Energy.",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.smartDescription": "Normal: Every [blue]3[/blue] cards draw [blue]1[/blue] (max [blue]1[/blue]/turn).\n[gold]Conjunction[/gold] ([blue]5+[/blue]): Max [blue]2[/blue]/turn; 1st grants [blue]1[/blue] Energy.",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.unleashedDescription": "Normal: Every [blue]2[/blue] cards draw [blue]1[/blue] (max [blue]2[/blue]/turn); first trigger gains [blue]1[/blue] Energy.\n[gold]Conjunction[/gold] ([blue]5+[/blue] Orbit): Max [blue]4[/blue]/turn; first [blue]2[/blue] triggers each gain [blue]1[/blue] Energy.",
+  "ASTESIAMOD-CYGNUS_SIGN_POWER.unleashedSmartDescription": "Normal: Every [blue]2[/blue] cards draw [blue]1[/blue] (max [blue]2[/blue]); 1st gains [blue]1[/blue] Energy.\n[gold]Conjunction[/gold] ([blue]5+[/blue]): Max [blue]4[/blue]/turn; first [blue]2[/blue] each gain [blue]1[/blue] Energy.",
+
+  "ASTESIAMOD-DRACO_SIGN_POWER.title": "Constellation: Draco",
+  "ASTESIAMOD-DRACO_SIGN_POWER.description": "Normal: Attacks deal [blue]+1[/blue] damage; first hit applies [blue]1[/blue] [gold]Astral Fragile[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue] Orbit): Attacks deal [blue]+2[/blue] damage; each Attack card's first hit per target applies [blue]1[/blue] [gold]Astral Fragile[/gold].",
+  "ASTESIAMOD-DRACO_SIGN_POWER.smartDescription": "Normal: Attacks [blue]+1[/blue], first hit applies [blue]1[/blue] [gold]Astral Fragile[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue]): Attacks [blue]+2[/blue], each Attack's first hit per target applies [blue]1[/blue] [gold]Astral Fragile[/gold].",
+  "ASTESIAMOD-DRACO_SIGN_POWER.unleashedDescription": "Normal: Attacks deal [blue]+2[/blue] damage; first hit applies [blue]1[/blue] [gold]Astral Fragile[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue] Orbit): Attacks deal [blue]+4[/blue] damage; every Attack hit applies [blue]1[/blue] [gold]Astral Fragile[/gold].",
+  "ASTESIAMOD-DRACO_SIGN_POWER.unleashedSmartDescription": "Normal: Attacks [blue]+2[/blue], first hit applies [blue]1[/blue] [gold]Astral Fragile[/gold].\n[gold]Conjunction[/gold] ([blue]5+[/blue]): Attacks [blue]+4[/blue], every Attack hit applies [blue]1[/blue] [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-POLARIS_SIGN_POWER.title": "Constellation: Polaris",
+  "ASTESIAMOD-POLARIS_SIGN_POWER.description": "Combines [gold]Taurus[/gold], [gold]Cygnus[/gold], and [gold]Draco[/gold] effects simultaneously (all three upgrade together in [gold]Conjunction[/gold] at [blue]5+[/blue] [gold]Star Orbit[/gold]).",
+  "ASTESIAMOD-POLARIS_SIGN_POWER.smartDescription": "Combines [gold]Taurus[/gold], [gold]Cygnus[/gold], and [gold]Draco[/gold] simultaneously, upgrading all three in [gold]Conjunction[/gold] at [blue]5+[/blue] [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-CONSTELLATION_GUARD_POWER.title": "Constellation Guard",
+  "ASTESIAMOD-CONSTELLATION_GUARD_POWER.description": "Playing Attacks grants [gold]Block[/gold]; playing Skills boosts your next Attack this turn.",
+  "ASTESIAMOD-CONSTELLATION_GUARD_POWER.smartDescription": "Whenever you play an Attack, gain [blue]{Amount}[/blue] [gold]Block[/gold]. Whenever you play a Skill, your next Attack this turn deals [blue]+{Amount}[/blue] damage.",
+
+  "ASTESIAMOD-ASTROLABE_CYCLE_POWER.title": "Astrolabe Cycle",
+  "ASTESIAMOD-ASTROLABE_CYCLE_POWER.description": "Increases [gold]Star Orbit[/gold] cap and grants [blue]1[/blue] [gold]Star Orbit[/gold] at the start of each turn.",
+  "ASTESIAMOD-ASTROLABE_CYCLE_POWER.smartDescription": "[gold]Star Orbit[/gold] cap [blue]+{Amount}[/blue]. At the start of your turn, gain [blue]1[/blue] [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.title": "Uncharted Star Map",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.description": "Applies [blue]+1[/blue] extra [gold]Astral Fragile[/gold]; each Attack's first hit against an afflicted target causes it to lose extra HP.",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.smartDescription": "Applies [blue]+1[/blue] extra [gold]Astral Fragile[/gold]; each Attack's first hit against an afflicted target causes it to lose [blue]{Amount}[/blue] extra HP.",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.unleashedDescription": "Applies [blue]+1[/blue] extra [gold]Astral Fragile[/gold]; enemies with [gold]Astral Fragile[/gold] deal less damage and lose HP whenever damaged by your Attacks.",
+  "ASTESIAMOD-UNCHARTED_STAR_MAP_POWER.unleashedSmartDescription": "Applies [blue]+1[/blue] extra [gold]Astral Fragile[/gold]; enemies with [gold]Astral Fragile[/gold] deal [blue]{Amount}%[/blue] less Attack damage and lose [blue]{Amount:cond:>=20?4|3}[/blue] HP whenever hit by your Attacks.",
+
+  "ASTESIAMOD-STAR_SURGE_POWER.title": "Star Surge",
+  "ASTESIAMOD-STAR_SURGE_POWER.description": "Up to [blue]2[/blue] times per turn when switching [gold]Constellations[/gold], gain a 0-cost [gold]Starlight Token[/gold].",
+  "ASTESIAMOD-STAR_SURGE_POWER.smartDescription": "For the first [blue]2[/blue] [gold]Constellation[/gold] switches each turn, add [blue]1[/blue] {Amount:cond:>1?chosen (1 of 3)|random} [gold]Starlight Token[/gold] to your hand.",
+  "ASTESIAMOD-STAR_SURGE_POWER.unleashedDescription": "Whenever you switch [gold]Constellations[/gold], gain a 0-cost [gold]Starlight Token[/gold].",
+  "ASTESIAMOD-STAR_SURGE_POWER.unleashedSmartDescription": "Whenever you switch [gold]Constellations[/gold], add [blue]1[/blue] {Amount:cond:>1?chosen (1 of 3)|random} [gold]Starlight Token[/gold] to your hand.",
+
+  "ASTESIAMOD-TWIN_STARS_POWER.title": "Twin Stars",
+  "ASTESIAMOD-TWIN_STARS_POWER.description": "Alternating Attack and Skill causes a random enemy to lose HP.",
+  "ASTESIAMOD-TWIN_STARS_POWER.smartDescription": "Alternating Attack and Skill causes a random enemy to lose [blue]{Amount}[/blue] HP (up to [blue]{Amount:cond:>=3?4|3}[/blue] times per turn).",
+  "ASTESIAMOD-TWIN_STARS_POWER.unleashedSmartDescription": "Alternating Attack and Skill causes a random enemy to lose [blue]{Amount}[/blue] HP (up to [blue]{Amount:cond:>=5?6|4}[/blue] times per turn).",
+
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.title": "Stars Witness the Past",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.description": "At turn start, [gold]Scry[/gold]. Discarding via [gold]Scry[/gold] replays your next card.",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.smartDescription": "At turn start, [gold]Scry[/gold] [blue]{Amount}[/blue]+1. For the first [blue]{Amount}[/blue] time(s) per turn you discard via [gold]Scry[/gold], replay your next card this turn.",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.unleashedDescription": "At turn start, [gold]Scry[/gold]. Discarding via [gold]Scry[/gold] grants Energy and replays your next card.",
+  "ASTESIAMOD-STARS_WITNESS_PAST_POWER.unleashedSmartDescription": "At turn start, [gold]Scry[/gold] [blue]{Amount}[/blue]+2. For the first [blue]{Amount}[/blue] time(s) per turn you discard via [gold]Scry[/gold], gain [blue]1[/blue] Energy and replay your next card this turn.",
+
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.title": "My Sword Is Starlight",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.description": "[gold]Star Orbit[/gold] cap [blue]+3[/blue]; spending [gold]Star Orbit[/gold] grants [gold]Block[/gold], and your first spend each turn refunds [blue]1[/blue] stack.",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.smartDescription": "[gold]Star Orbit[/gold] cap [blue]+3[/blue] (hard cap [blue]10[/blue]); spending [gold]Star Orbit[/gold] grants [blue]{Amount}[/blue] [gold]Block[/gold], and your first spend each turn refunds [blue]1[/blue] stack.",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.unleashedDescription": "Removes the [gold]Star Orbit[/gold] cap; spending [gold]Star Orbit[/gold] refunds [blue]1[/blue] stack and grants [gold]Block[/gold].",
+  "ASTESIAMOD-SWORD_IS_STARLIGHT_POWER.unleashedSmartDescription": "Removes the [gold]Star Orbit[/gold] hard cap; whenever you spend [gold]Star Orbit[/gold], refund [blue]1[/blue] [gold]Star Orbit[/gold] and gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.title": "Frlibe on the Palace",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.description": "Illuminates [blue]2[/blue] random [gold]Constellations[/gold] at turn start; for the first [blue]2[/blue] switches each turn, apply [blue]1[/blue] [gold]Astral Fragile[/gold] to all enemies and draw [blue]1[/blue] card.",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.smartDescription": "Illuminates [blue]2[/blue] random [gold]Constellations[/gold] at turn start; first [blue]2[/blue] switches each turn apply [blue]1[/blue] [gold]Astral Fragile[/gold] to all enemies and draw [blue]1[/blue] card.",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.unleashedDescription": "Illuminates [blue]2[/blue] random [gold]Constellations[/gold] at turn start; switching [gold]Constellations[/gold] applies [blue]2[/blue] [gold]Astral Fragile[/gold] to all enemies and draws [blue]1[/blue] card.",
+  "ASTESIAMOD-FRLIBE_PALACE_POWER.unleashedSmartDescription": "Illuminates [blue]2[/blue] random [gold]Constellations[/gold] at turn start; switching [gold]Constellations[/gold] applies [blue]2[/blue] [gold]Astral Fragile[/gold] to all enemies and draws [blue]1[/blue] card.",
+
+  "ASTESIAMOD-STARLIGHT_REFLECTION_POWER.title": "Starlight Reflection",
+  "ASTESIAMOD-STARLIGHT_REFLECTION_POWER.description": "Until next turn, taking Attack damage causes the attacker to lose HP and applies [gold]Astral Fragile[/gold].",
+  "ASTESIAMOD-STARLIGHT_REFLECTION_POWER.smartDescription": "Until next turn, whenever you take Attack damage, the attacker loses [blue]{Amount}[/blue] HP and gains [blue]1[/blue] [gold]Astral Fragile[/gold].",
+
+  "ASTESIAMOD-CEREMONIAL_STANCE_POWER.title": "Ceremonial Swordplay",
+  "ASTESIAMOD-CEREMONIAL_STANCE_POWER.description": "Whenever you gain [gold]Star Orbit[/gold], gain [gold]Block[/gold].",
+  "ASTESIAMOD-CEREMONIAL_STANCE_POWER.smartDescription": "Whenever you gain [gold]Star Orbit[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold] per stack.",
+
+  "ASTESIAMOD-RHINE_STUDY_POWER.title": "Rhine Philology",
+  "ASTESIAMOD-RHINE_STUDY_POWER.description": "Whenever you finish a [gold]Scry[/gold], gain [gold]Block[/gold].",
+  "ASTESIAMOD-RHINE_STUDY_POWER.smartDescription": "Whenever you [gold]Scry[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.title": "Star-Core Watch",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.description": "Gain [gold]Block[/gold] per [gold]Star Orbit[/gold] at turn start; triggering [gold]Starlight Resonance[/gold] at [blue]5+[/blue] [gold]Star Orbit[/gold] grants [blue]1[/blue] Energy.",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.smartDescription": "At turn start, gain [blue]{Amount}[/blue] [gold]Block[/gold] per [gold]Star Orbit[/gold]. Triggering [gold]Starlight Resonance[/gold] at [blue]5+[/blue] [gold]Star Orbit[/gold] grants [blue]1[/blue] Energy.",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.unleashedDescription": "Gain [gold]Block[/gold] per [gold]Star Orbit[/gold] at turn start; triggering [gold]Starlight Resonance[/gold] grants [blue]1[/blue] Energy.",
+  "ASTESIAMOD-STAR_CORE_WATCH_POWER.unleashedSmartDescription": "At turn start, gain [blue]{Amount}[/blue] [gold]Block[/gold] per [gold]Star Orbit[/gold]. Triggering [gold]Starlight Resonance[/gold] grants [blue]1[/blue] Energy.",
+
+  "ASTESIAMOD-STARRY_MARVEL_POWER.title": "Starry Marvel",
+  "ASTESIAMOD-STARRY_MARVEL_POWER.description": "Gain a [gold]Starlight Token[/gold] at turn start; playing 0-cost cards causes a random enemy to lose HP.",
+  "ASTESIAMOD-STARRY_MARVEL_POWER.smartDescription": "At turn start, add [blue]1[/blue] random {Amount:cond:>=3?upgraded |}[gold]Starlight Token[/gold] to your hand. Playing a 0-cost card causes a random enemy to lose [blue]{Amount}[/blue] HP.",
+  "ASTESIAMOD-STARRY_MARVEL_POWER.unleashedSmartDescription": "At turn start, add [blue]1[/blue] random {Amount:cond:>=5?upgraded |}[gold]Starlight Token[/gold] to your hand. Playing a 0-cost card causes a random enemy to lose [blue]{Amount}[/blue] HP.",
+
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.title": "Dawn & Refulgence",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.description": "When [gold]Starlight Resonance[/gold] triggers, gain extra [gold]Star Orbit[/gold], [gold]Block[/gold], and apply [gold]Astral Fragile[/gold] to all enemies.",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.smartDescription": "When [gold]Starlight Resonance[/gold] triggers, gain [blue]{Amount}[/blue] [gold]Star Orbit[/gold], apply [blue]{Amount}[/blue] [gold]Astral Fragile[/gold] to all enemies, and gain [blue]3[/blue]x[blue]{Amount}[/blue] [gold]Block[/gold].",
+  "ASTESIAMOD-DAWN_AND_REFULGENCE_POWER.unleashedSmartDescription": "When [gold]Starlight Resonance[/gold] triggers, gain [blue]{Amount}[/blue] [gold]Star Orbit[/gold], apply [blue]{Amount}[/blue] [gold]Astral Fragile[/gold] to all enemies, and gain [blue]4[/blue]x[blue]{Amount}[/blue] [gold]Block[/gold].",
+
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.title": "Celestial Atlas",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.description": "Switching [gold]Constellations[/gold] grants [gold]Star Orbit[/gold] and [gold]Block[/gold]; every 4th switch illuminates [gold]Polaris[/gold].",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.smartDescription": "Whenever you switch [gold]Constellations[/gold], gain [blue]{Amount}[/blue] [gold]Star Orbit[/gold] and [blue]2[/blue]x[blue]{Amount}[/blue] [gold]Block[/gold]; every 4th switch illuminates [gold]Polaris[/gold].",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.unleashedDescription": "Switching [gold]Constellations[/gold] grants [gold]Star Orbit[/gold] and [gold]Block[/gold]; every 3rd switch illuminates [gold]Polaris[/gold].",
+  "ASTESIAMOD-CELESTIAL_ATLAS_POWER.unleashedSmartDescription": "Whenever you switch [gold]Constellations[/gold], gain [blue]{Amount}[/blue] [gold]Star Orbit[/gold] and [blue]4[/blue]x[blue]{Amount}[/blue] [gold]Block[/gold]; every 3rd switch illuminates [gold]Polaris[/gold].",
+
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.title": "Orbit Overdraw",
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.description": "At the end of this turn, lose stacks of [gold]Star Orbit[/gold].",
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.smartDescription": "At the end of this turn, lose up to [blue]{Amount}[/blue] [gold]Star Orbit[/gold]."
+}
