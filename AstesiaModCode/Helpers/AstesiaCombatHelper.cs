@@ -67,7 +67,9 @@ public static class AstesiaCombatHelper
         return GetSoftOrbitCap(owner);
     }
 
-    public static bool IsFullOrbit(Creature owner) => owner.GetPowerAmount<StarOrbitPower>() >= BaseMaxStarOrbit;
+    public static bool IsFullOrbit(Creature owner) =>
+        owner.GetPowerAmount<StarOrbitPower>() >= BaseMaxStarOrbit
+        || owner.HasPower<PrimordialStarCodexPower>();
 
     public static async Task TriggerStarOrbitPulseAsync(
         PlayerChoiceContext choiceContext,
@@ -234,7 +236,7 @@ public static class AstesiaCombatHelper
         }
 
         int effectiveSpent = orbit.Amount;
-        int actualDeduct = (retainAtFullOrbit > 0 && effectiveSpent >= BaseMaxStarOrbit)
+        int actualDeduct = (retainAtFullOrbit > 0 && IsFullOrbit(owner))
             ? Math.Max(0, effectiveSpent - retainAtFullOrbit)
             : effectiveSpent;
 

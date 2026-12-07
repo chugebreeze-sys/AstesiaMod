@@ -279,5 +279,9 @@
   "ASTESIAMOD-CELESTIAL_ATLAS.unleashedDescription": "Choose [blue]1[/blue] basic [gold]Constellation[/gold] to illuminate.\nWhenever you switch [gold]Constellations[/gold], gain [blue]1[/blue] [gold]Star Orbit[/gold] and [blue]4[/blue] [gold]Block[/gold]; every 3rd switch illuminates [gold]Polaris[/gold]!",
 
   "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.title": "Dawnbreaker Morningstar",
-  "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.description": "Costs [blue]1[/blue] less for each [gold]Star Orbit[/gold] you have.\nDeal {Damage:diff()} damage and apply {Fragile:diff()} [gold]Astral Fragile[/gold] to ALL enemies; in [gold]Polaris[/gold] or at [blue]5+[/blue] [gold]Star Orbit[/gold], ALL enemies lose {HpLoss:diff()} HP."
+  "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.description": "Costs [blue]1[/blue] less for each [gold]Star Orbit[/gold] you have.\nDeal {Damage:diff()} damage and apply {Fragile:diff()} [gold]Astral Fragile[/gold] to ALL enemies; in [gold]Polaris[/gold] or at [blue]5+[/blue] [gold]Star Orbit[/gold], ALL enemies lose {HpLoss:diff()} HP.",
+
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX.title": "Primordial Star Codex",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX.description": "You are always considered to be in [gold]Conjunction[/gold].",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX.unleashedDescription": "You are always considered to be in [gold]Conjunction[/gold].\nAt the start of your turn, gain [blue]1[/blue] [gold]Star Orbit[/gold]."
 }

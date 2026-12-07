@@ -316,3 +316,23 @@ public class OrbitDrainPower : AstesiaModPower
         await PowerCmd.Remove(this);
     }
 }
+
+public class PrimordialStarCodexPower : AstesiaModPower
+{
+    public override PowerType Type => PowerType.Buff;
+    public override PowerStackType StackType => PowerStackType.Counter;
+
+    protected override IEnumerable<IHoverTip> ExtraHoverTips =>
+        [HoverTipFactory.FromPower<StarOrbitPower>()];
+
+    public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
+    {
+        if (!AstesiaBalanceMode.IsUnleashed || player.Creature != Owner || Owner.IsDead)
+        {
+            return;
+        }
+
+        Flash();
+        await AstesiaCombatHelper.GainStarOrbitAsync(choiceContext, Owner, Amount, Owner);
+    }
+}

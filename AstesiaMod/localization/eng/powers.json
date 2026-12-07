@@ -120,5 +120,11 @@
 
   "ASTESIAMOD-ORBIT_DRAIN_POWER.title": "Orbit Overdraw",
   "ASTESIAMOD-ORBIT_DRAIN_POWER.description": "At the end of this turn, lose stacks of [gold]Star Orbit[/gold].",
-  "ASTESIAMOD-ORBIT_DRAIN_POWER.smartDescription": "At the end of this turn, lose up to [blue]{Amount}[/blue] [gold]Star Orbit[/gold]."
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.smartDescription": "At the end of this turn, lose up to [blue]{Amount}[/blue] [gold]Star Orbit[/gold].",
+
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.title": "Primordial Star Codex",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.description": "Always count as being in [gold]Conjunction[/gold] (Constellations and finishers always gain their [blue]5+[/blue] [gold]Star Orbit[/gold] bonuses).",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.smartDescription": "Always in [gold]Conjunction[/gold] regardless of current [gold]Star Orbit[/gold].",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.unleashedDescription": "Always count as being in [gold]Conjunction[/gold] and gain [gold]Star Orbit[/gold] at the start of each turn.",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.unleashedSmartDescription": "Always in [gold]Conjunction[/gold]; gain [blue]{Amount}[/blue] [gold]Star Orbit[/gold] at the start of your turn."
 }

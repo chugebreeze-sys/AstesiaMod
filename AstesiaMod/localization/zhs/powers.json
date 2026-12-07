@@ -120,5 +120,11 @@
 
   "ASTESIAMOD-ORBIT_DRAIN_POWER.title": "轨能透支",
   "ASTESIAMOD-ORBIT_DRAIN_POWER.description": "本回合结束时失去一定层数的[gold]星轨[/gold]。",
-  "ASTESIAMOD-ORBIT_DRAIN_POWER.smartDescription": "本回合结束时失去至多 [blue]{Amount}[/blue] 层[gold]星轨[/gold]。"
+  "ASTESIAMOD-ORBIT_DRAIN_POWER.smartDescription": "本回合结束时失去至多 [blue]{Amount}[/blue] 层[gold]星轨[/gold]。",
+
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.title": "原初星典",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.description": "始终视为处于[gold]天体合相[/gold]状态（所有星兆与终结牌均享受满 [blue]5[/blue] 层[gold]星轨[/gold]的合相效果）。",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.smartDescription": "始终视为处于[gold]天体合相[/gold]状态（无视当前[gold]星轨[/gold]层数）。",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.unleashedDescription": "始终视为处于[gold]天体合相[/gold]状态，并在每回合开始时获得[gold]星轨[/gold]。",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX_POWER.unleashedSmartDescription": "始终视为处于[gold]天体合相[/gold]状态；每回合开始时获得 [blue]{Amount}[/blue] 层[gold]星轨[/gold]。"
 }

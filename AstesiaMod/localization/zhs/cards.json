@@ -279,5 +279,9 @@
   "ASTESIAMOD-CELESTIAL_ATLAS.unleashedDescription": "立即选择并点亮 [blue]1[/blue] 种基础[gold]星兆[/gold]。\n每当你切换[gold]星兆[/gold]时，获得 [blue]1[/blue] 层[gold]星轨[/gold]与 [blue]4[/blue] 点[gold]格挡[/gold]；每累计切换 [blue]3[/blue] 次，直接点亮[gold]辉星[/gold]！",
 
   "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.title": "破暗启明星",
-  "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.description": "你在战斗中每拥有 [blue]1[/blue] 层[gold]星轨[/gold]，此牌耗能 [blue]-1[/blue]。\n对所有敌人造成 {Damage:diff()} 点伤害并施加 {Fragile:diff()} 层[gold]星蚀[/gold]；处于[gold]辉星[/gold]或满 [blue]5[/blue] 层[gold]星轨[/gold]时，额外使所有敌人失去 {HpLoss:diff()} 点生命。"
+  "ASTESIAMOD-DAWNBREAKER_MORNINGSTAR.description": "你在战斗中每拥有 [blue]1[/blue] 层[gold]星轨[/gold]，此牌耗能 [blue]-1[/blue]。\n对所有敌人造成 {Damage:diff()} 点伤害并施加 {Fragile:diff()} 层[gold]星蚀[/gold]；处于[gold]辉星[/gold]或满 [blue]5[/blue] 层[gold]星轨[/gold]时，额外使所有敌人失去 {HpLoss:diff()} 点生命。",
+
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX.title": "原初星典",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX.description": "你始终视为处于[gold]天体合相[/gold]状态。",
+  "ASTESIAMOD-PRIMORDIAL_STAR_CODEX.unleashedDescription": "你始终视为处于[gold]天体合相[/gold]状态。\n每回合开始时，获得 [blue]1[/blue] 层[gold]星轨[/gold]。"
 }

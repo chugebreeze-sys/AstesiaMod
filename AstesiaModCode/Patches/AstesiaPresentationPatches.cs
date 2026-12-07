@@ -14,6 +14,7 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Relics;
 using MegaCrit.Sts2.Core.Multiplayer.Game.Lobby;
 using MegaCrit.Sts2.Core.Nodes;
 using MegaCrit.Sts2.Core.Nodes.Combat;
@@ -728,6 +729,19 @@ public static class AstesiaRelicUnleashedDescriptionPatch
             {
                 __result = new LocString("relics", key);
             }
+        }
+    }
+}
+
+[HarmonyPatch(typeof(DustyTome), nameof(DustyTome.AfterObtained))]
+public static class DustyTomeAstesiaFallbackPatch
+{
+    [HarmonyPrefix]
+    private static void Prefix(DustyTome __instance)
+    {
+        if (__instance.AncientCard == null && __instance.Owner?.Character is Astesia)
+        {
+            __instance.SetupForPlayer(__instance.Owner);
         }
     }
 }

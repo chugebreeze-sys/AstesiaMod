@@ -4,7 +4,7 @@
 
 Playable **Astesia** (*Arknights*) character mod for *Slay the Spire 2*.
 
-- **当前版本 / Version**: `v0.5.0`
+- **当前版本 / Version**: `v0.5.1`
 - **适配游戏版本 / Min Game Version**: `>= 0.107.0`
 - **前置依赖 / Required Dependency**: `BaseLib >= 3.4.8`
 - **Steam 创意工坊 / Steam Workshop**: [AstesiaMod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3844066758)
@@ -21,7 +21,7 @@ Playable **Astesia** (*Arknights*) character mod for *Slay the Spire 2*.
   - **☆ Balanced Mode (Default)**: 72 HP, vanilla A10 & co-op power curve, Star Orbit hard cap 10, Pulse max 2/turn (half Block rounded up), tuned Constellations, +15%/+25% Astral Fragile, true Orbit spend on finishers.
   - **✦ Unleash True Starry Sky (Pre-Nerf)**: One-click toggle restoring 80 HP, uncapped Orbit, unlimited 1:1 Pulses (including Token Exhaust), original Constellations, +25%/+35% Astral Fragile, and full-orbit retain burst.
 - **完整角色内容 / Complete Character Kit**:
-  - **75 张职业牌**（28 攻击 / 33 技能 / 14 能力）+ **5 张星辰衍生牌** + **3 张星兆抉择牌**（共 83 张独立卡图）
+  - **75 张职业牌**（28 攻击 / 33 技能 / 14 能力）+ **1 张专属先古牌**（《原初星典》，适配达夫遗物「尘封魔典」）+ **5 张星辰衍生牌** + **3 张星兆抉择牌**（共 84 张独立卡图，含全画先古卡图）
   - **8 件专属遗物**（含乌比卡天球仪、真理天球仪及 6 件星象/彩蛋遗物）
   - **3 瓶专属药水**（星轨澄液、星蚀药剂、辉星合相饮）
 - **4 套原生 Spine 4.2.43 动态换装 / 4 Native Spine 4.2.43 Outfits**:
@@ -57,7 +57,7 @@ Playable **Astesia** (*Arknights*) character mod for *Slay the Spire 2*.
 3. 启动《杀戮尖塔 2》即可在角色选择界面看到星极。
 
 ### 方式二：GitHub Releases 手动安装 / Option 2: Manual Install from GitHub Releases
-1. 从本仓库的 **Releases** 页面下载最新的 `AstesiaMod-v0.5.0.zip`。
+1. 从本仓库的 **Releases** 页面下载最新的 `AstesiaMod-v0.5.1.zip`。
 2. 解压压缩包，将里面的 `AstesiaMod/` 文件夹（内含 `AstesiaMod.dll`、`AstesiaMod.json`、`AstesiaMod.pck` 等）放入游戏目录的 `mods/` 文件夹中：
    `<Slay the Spire 2>/mods/AstesiaMod/`
 3. 确保 `mods/` 中已安装 **BaseLib**，然后启动游戏。

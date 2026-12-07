@@ -153,7 +153,7 @@ public static class AstesiaStarOrbitVfx
         float delaySec = Math.Min(seq * 0.085f, 0.34f);
         float arcSign = (seq & 1) == 0 ? 1f : -0.65f;
         float arcMagnitude = 115f + (seq % 3) * 34f;
-        bool isFullOrbit = orbitStacks >= AstesiaCombatHelper.BaseMaxStarOrbit;
+        bool isFullOrbit = AstesiaCombatHelper.IsFullOrbit(owner);
 
         _activeProjectileCount++;
         AstesiaStarProjectileNode projectile = new(
@@ -258,6 +258,7 @@ internal sealed class AstesiaStarOrbitRingController
     private int _nextLaunchStarIndex;
 
     private int _cachedStacks;
+    private bool _cachedIsConjunction;
     private float _pollTimer;
     private float _timeSec;
     private float _orbitPhase;
@@ -389,7 +390,7 @@ internal sealed class AstesiaStarOrbitRingController
         float alphaSpeed = _cachedStacks > 0 ? 6.5f : 4.2f;
         _masterAlpha = Mathf.MoveToward(_masterAlpha, targetAlpha, dt * alphaSpeed);
 
-        float targetConjunction = _cachedStacks >= AstesiaCombatHelper.BaseMaxStarOrbit ? 1f : 0f;
+        float targetConjunction = (_cachedStacks >= AstesiaCombatHelper.BaseMaxStarOrbit || _cachedIsConjunction) ? 1f : 0f;
         _conjunctionBlend = Mathf.MoveToward(_conjunctionBlend, targetConjunction, dt * 3.8f);
 
         _currentPrimaryColor = _currentPrimaryColor.Lerp(_targetPrimaryColor, Math.Min(1f, dt * 6f));
@@ -701,10 +702,12 @@ internal sealed class AstesiaStarOrbitRingController
         if (entity == null || entity.IsDead || entity.CombatState == null)
         {
             _cachedStacks = 0;
+            _cachedIsConjunction = false;
             return;
         }
 
         _cachedStacks = entity.GetPowerAmount<StarOrbitPower>();
+        _cachedIsConjunction = AstesiaCombatHelper.IsFullOrbit(entity);
 
         // Harmonize orbit accent palette with currently active Four Constellation Sign
         if (entity.HasPower<PolarisSignPower>())
